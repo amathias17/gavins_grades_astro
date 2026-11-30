@@ -1,5 +1,7 @@
 # Repository Memory
 
+- Grade scraping Actions is pinned to ubuntu-24.04 because Playwright 1.57 cannot install Chromium on Ubuntu 26.04; retain the pin when updating workflows.
+
 - Stack: Astro 5 + tailwindcss@4 via vite plugin; active dashboard and class-plan styling uses DM Sans/DM Mono with a rounded charcoal/sage/sand study-room treatment; layout at src/layouts/BaseLayout.astro imports global.css.
 - AGENTS.md cleaned of encoding artifacts and duplicate sections; tooling directives consolidated.
 - AGENTS.md now states that unavailable MCPs must be explicitly noted, skipped, and replaced with closest local alternatives.

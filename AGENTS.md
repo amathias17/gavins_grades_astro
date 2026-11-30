@@ -67,6 +67,7 @@
 - Scraper fix (12/21/2025): extractAssignmentDetails now clicks assignments by unique data attributes (data-aid, data-gid) instead of DOM index to prevent mis-matching after pagination. organizeByClass groups by classId first, correctly separating 9 classes instead of lumping all into one. classIdMap now also attempts assignment row group-child/group-parent mapping with classDesc fallbacks; classId may still be used as a last resort if no mapping is available. See issue gavins_grades_astro-orf.
 
 ## Build, Test, and Development
+- Grade scraping Actions uses ubuntu-24.04 to keep browser installation compatible with Playwright 1.57; avoid ubuntu-latest until Playwright supports the newer runner OS.
 - npm install - install deps (Astro, Tailwind, Playwright).
 - npm run dev - start dev server at http://localhost:4321.
 - npm run build - production build; also type-checks.
