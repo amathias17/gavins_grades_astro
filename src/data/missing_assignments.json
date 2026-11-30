@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "11/17/2026, 09:04 PM",
+    "last_updated": "11/30/2026, 08:20 AM",
     "count": 13
   },
   "missing_assignments": [
@@ -11,6 +11,14 @@
       "teacher": "Patrick Kirby",
       "category": "Class Work",
       "max_points": "10"
+    },
+    {
+      "due_date": "11/13/2026",
+      "assignment_name": "Ch 19-2 Eygptian Civilization",
+      "class_name": "WORLD STUDIES",
+      "teacher": "Donald Dull Jr",
+      "category": "Class Work",
+      "max_points": "50"
     },
     {
       "due_date": "11/12/2026",
@@ -49,14 +57,6 @@
       "assignment_name": "ECM Reading",
       "class_name": "CHEMISTRY",
       "teacher": "Patrick Kirby",
-      "category": "Class Work",
-      "max_points": "10"
-    },
-    {
-      "due_date": "11/05/2026",
-      "assignment_name": "Ch 19-1 Early East African Civilization",
-      "class_name": "WORLD STUDIES",
-      "teacher": "Donald Dull Jr",
       "category": "Class Work",
       "max_points": "10"
     },
