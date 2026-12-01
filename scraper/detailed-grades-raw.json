@@ -1073,22 +1073,6 @@
   },
   {
     "classId": "47762",
-    "assignmentId": "1695087",
-    "studentId": "1396",
-    "className": "CHEMISTRY",
-    "teacher": "Patrick Kirby",
-    "period": "3",
-    "currentGrade": 75,
-    "assignmentName": "Solutions Reading",
-    "dateDue": "11/16/2026",
-    "dueDate": "11/16/2026",
-    "earnedPoints": 0,
-    "totalPoints": 10,
-    "weight": 1,
-    "graded": true
-  },
-  {
-    "classId": "47762",
     "assignmentId": "1694710",
     "studentId": "1396",
     "className": "CHEMISTRY",
@@ -1100,6 +1084,22 @@
     "dueDate": "11/16/2026",
     "earnedPoints": 24,
     "totalPoints": 30,
+    "weight": 1,
+    "graded": true
+  },
+  {
+    "classId": "47762",
+    "assignmentId": "1695087",
+    "studentId": "1396",
+    "className": "CHEMISTRY",
+    "teacher": "Patrick Kirby",
+    "period": "3",
+    "currentGrade": 75,
+    "assignmentName": "Solutions Reading",
+    "dateDue": "11/16/2026",
+    "dueDate": "11/16/2026",
+    "earnedPoints": 0,
+    "totalPoints": 10,
     "weight": 1,
     "graded": true
   },
@@ -2362,9 +2362,9 @@
     "assignmentName": "Tissue Quiz",
     "dateDue": "11/05/2026",
     "dueDate": "11/05/2026",
-    "earnedPoints": 21,
-    "totalPoints": 25,
-    "weight": 1,
+    "earnedPoints": 11,
+    "totalPoints": 16,
+    "weight": null,
     "graded": true
   },
   {

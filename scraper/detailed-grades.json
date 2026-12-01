@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-11-30T13:20:45.809Z",
+    "scrapedAt": "2026-12-01T09:12:59.856Z",
     "totalClasses": 13,
     "totalAssignments": 275
   },
@@ -564,18 +564,18 @@
           "graded": true
         },
         {
-          "name": "Solutions Reading",
-          "dueDate": "11/16/2026",
-          "earnedPoints": 0,
-          "totalPoints": 10,
-          "weight": 1,
-          "graded": true
-        },
-        {
           "name": "ECM Quiz",
           "dueDate": "11/16/2026",
           "earnedPoints": 24,
           "totalPoints": 30,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Solutions Reading",
+          "dueDate": "11/16/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
           "weight": 1,
           "graded": true
         },
@@ -1222,9 +1222,9 @@
         {
           "name": "Tissue Quiz",
           "dueDate": "11/05/2026",
-          "earnedPoints": 21,
-          "totalPoints": 25,
-          "weight": 1,
+          "earnedPoints": 11,
+          "totalPoints": 16,
+          "weight": null,
           "graded": true
         },
         {
