@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "12/01/2026, 04:12 AM",
+    "last_updated": "12/01/2026, 12:12 PM",
     "most_recent_date": "12/1/2026",
     "total_classes": 13
   },
@@ -107,8 +107,8 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 62,
-      "letter_grade": "D"
+      "current_grade": 70,
+      "letter_grade": "C"
     },
     {
       "class_name": "Anatomy & Physiol",
@@ -2470,7 +2470,7 @@
       "11/17/2026": 52,
       "11/18/2026": 52,
       "11/30/2026": 62,
-      "12/1/2026": 62
+      "12/1/2026": 70
     },
     "Anatomy & Physiol": {
       "8/25/2026": null,
@@ -2989,7 +2989,7 @@
       "12/1/2026": 75
     }
   },
-  "overall_average": 74,
+  "overall_average": 75,
   "average_history": {
     "11/24/2025": 84,
     "11/25/2025": 84,
@@ -3344,7 +3344,7 @@
     "11/17/2026": 69,
     "11/18/2026": 69,
     "11/30/2026": 74,
-    "12/1/2026": 74
+    "12/1/2026": 75
   },
   "streak": 0,
   "streak_history": {

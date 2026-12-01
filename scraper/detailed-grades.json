@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-01T09:12:59.856Z",
+    "scrapedAt": "2026-12-01T17:12:43.759Z",
     "totalClasses": 13,
     "totalAssignments": 275
   },
@@ -985,7 +985,7 @@
       "className": "INTRMEDIATE ALG II",
       "teacher": "Jodi Lambertus",
       "period": "4",
-      "currentGrade": 62,
+      "currentGrade": 70,
       "assignments": [
         {
           "name": "Thanksgiving Feast",
@@ -1222,9 +1222,9 @@
         {
           "name": "Tissue Quiz",
           "dueDate": "11/05/2026",
-          "earnedPoints": 11,
-          "totalPoints": 16,
-          "weight": null,
+          "earnedPoints": 21,
+          "totalPoints": 25,
+          "weight": 1,
           "graded": true
         },
         {
