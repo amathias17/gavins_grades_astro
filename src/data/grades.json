@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "12/02/2026, 05:26 AM",
+    "last_updated": "12/02/2026, 05:34 PM",
     "most_recent_date": "12/2/2026",
     "total_classes": 13
   },
@@ -152,8 +152,8 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 68,
-      "letter_grade": "D"
+      "current_grade": 72,
+      "letter_grade": "C"
     },
     {
       "class_name": "Mod Film & Culture",
@@ -2728,7 +2728,7 @@
       "11/18/2026": 75,
       "11/30/2026": 68,
       "12/1/2026": 68,
-      "12/2/2026": 68
+      "12/2/2026": 72
     },
     "Mod Film & Culture": {
       "8/25/2026": null,
@@ -3002,7 +3002,7 @@
       "12/2/2026": 75
     }
   },
-  "overall_average": 75,
+  "overall_average": 76,
   "average_history": {
     "11/24/2025": 84,
     "11/25/2025": 84,
@@ -3358,7 +3358,7 @@
     "11/18/2026": 69,
     "11/30/2026": 74,
     "12/1/2026": 75,
-    "12/2/2026": 75
+    "12/2/2026": 76
   },
   "streak": 0,
   "streak_history": {
