@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-03T14:46:31.615Z",
+    "scrapedAt": "2026-12-03T20:24:42.877Z",
     "totalClasses": 13,
     "totalAssignments": 282
   },
@@ -302,9 +302,9 @@
         {
           "name": "Grace Satellites Reading",
           "dueDate": "10/01/2026",
-          "earnedPoints": 11,
-          "totalPoints": 16,
-          "weight": null,
+          "earnedPoints": 13,
+          "totalPoints": 15,
+          "weight": 1,
           "graded": true
         },
         {
@@ -614,9 +614,9 @@
         {
           "name": "Properties Quiz",
           "dueDate": "11/09/2026",
-          "earnedPoints": 28,
-          "totalPoints": 30,
-          "weight": 1,
+          "earnedPoints": 11,
+          "totalPoints": 16,
+          "weight": null,
           "graded": true
         },
         {
@@ -838,10 +838,10 @@
         {
           "name": "Careers in Chemistry",
           "dueDate": "10/01/2026",
-          "earnedPoints": 11,
-          "totalPoints": 16,
-          "weight": null,
-          "graded": true
+          "earnedPoints": 0,
+          "totalPoints": 0,
+          "weight": 1,
+          "graded": false
         },
         {
           "name": "Branches of Chemistry Notes",
@@ -1086,9 +1086,9 @@
         {
           "name": "DM: 2-1 Review",
           "dueDate": "11/02/2026",
-          "earnedPoints": 11,
-          "totalPoints": 16,
-          "weight": null,
+          "earnedPoints": 9.6,
+          "totalPoints": 10,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1526,9 +1526,9 @@
         {
           "name": "Organization C.M and notes",
           "dueDate": "09/09/2026",
-          "earnedPoints": 11,
-          "totalPoints": 16,
-          "weight": null,
+          "earnedPoints": 15,
+          "totalPoints": 15,
+          "weight": 1,
           "graded": true
         },
         {
@@ -2185,15 +2185,15 @@
       "className": "ENGLISH 11",
       "teacher": "Audrey Cromell",
       "period": "8",
-      "currentGrade": 98,
+      "currentGrade": 99,
       "assignments": [
         {
           "name": "F451 Part 1 Assessment",
           "dueDate": "12/03/2026",
-          "earnedPoints": 0,
+          "earnedPoints": 30,
           "totalPoints": 30,
           "weight": 1,
-          "graded": false
+          "graded": true
         },
         {
           "name": "Fahrenheit Notes Pages 17-65",
