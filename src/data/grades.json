@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "12/03/2026, 08:54 PM",
+    "last_updated": "12/04/2026, 03:31 PM",
     "most_recent_date": "12/4/2026",
     "total_classes": 13
   },
@@ -92,8 +92,8 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 80,
-      "letter_grade": "B"
+      "current_grade": 75,
+      "letter_grade": "C"
     },
     {
       "class_name": "Intrmediate Alg Ii",
@@ -182,7 +182,7 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 47,
+      "current_grade": 58,
       "letter_grade": "F"
     },
     {
@@ -197,7 +197,7 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 99,
+      "current_grade": 97,
       "letter_grade": "A"
     }
   ],
@@ -2918,7 +2918,7 @@
       "12/1/2026": 47,
       "12/2/2026": 47,
       "12/3/2026": 47,
-      "12/4/2026": 47
+      "12/4/2026": 58
     },
     "English 11": {
       "8/25/2026": null,
@@ -3004,7 +3004,7 @@
       "12/1/2026": 98,
       "12/2/2026": 98,
       "12/3/2026": 99,
-      "12/4/2026": 99
+      "12/4/2026": 97
     },
     "Chemistry": {
       "11/4/2026": 0,
@@ -3025,7 +3025,7 @@
       "12/1/2026": 75,
       "12/2/2026": 75,
       "12/3/2026": 80,
-      "12/4/2026": 80
+      "12/4/2026": 75
     }
   },
   "overall_average": 76,

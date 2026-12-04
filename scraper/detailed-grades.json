@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-04T01:54:07.792Z",
+    "scrapedAt": "2026-12-04T20:31:17.154Z",
     "totalClasses": 13,
-    "totalAssignments": 282
+    "totalAssignments": 287
   },
   "classes": [
     {
@@ -444,6 +444,14 @@
       "currentGrade": 100,
       "assignments": [
         {
+          "name": "Week 14",
+          "dueDate": "12/04/2026",
+          "earnedPoints": 40,
+          "totalPoints": 40,
+          "weight": 1,
+          "graded": true
+        },
+        {
           "name": "Week 13",
           "dueDate": "11/24/2026",
           "earnedPoints": 20,
@@ -553,7 +561,7 @@
       "className": "CHEMISTRY",
       "teacher": "Patrick Kirby",
       "period": "3",
-      "currentGrade": 80,
+      "currentGrade": 75,
       "assignments": [
         {
           "name": "Solutions Reading",
@@ -569,7 +577,7 @@
           "earnedPoints": 0,
           "totalPoints": 20,
           "weight": 1,
-          "graded": false
+          "graded": true
         },
         {
           "name": "Gummy Bear Lab",
@@ -1006,7 +1014,7 @@
         {
           "name": "DM: Dec 2",
           "dueDate": "12/02/2026",
-          "earnedPoints": 2.7,
+          "earnedPoints": 3.3,
           "totalPoints": 10,
           "weight": 1,
           "graded": true
@@ -1889,13 +1897,37 @@
       "className": "WORLD STUDIES",
       "teacher": "Donald Dull Jr",
       "period": "7",
-      "currentGrade": 47,
+      "currentGrade": 58,
       "assignments": [
         {
           "name": "Ch 19-2 Eygptian Civilization",
           "dueDate": "11/13/2026",
           "earnedPoints": 0,
           "totalPoints": 50,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "CH 19-4 Bantu Migration",
+          "dueDate": "12/04/2026",
+          "earnedPoints": 0,
+          "totalPoints": 18,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "ch 19-3 Nigeria geography history culture",
+          "dueDate": "12/02/2026",
+          "earnedPoints": 22,
+          "totalPoints": 22,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Ch 19-3 Cote d'Ivoire Geography",
+          "dueDate": "12/02/2026",
+          "earnedPoints": 24,
+          "totalPoints": 24,
           "weight": 1,
           "graded": true
         },
@@ -2185,8 +2217,16 @@
       "className": "ENGLISH 11",
       "teacher": "Audrey Cromell",
       "period": "8",
-      "currentGrade": 99,
+      "currentGrade": 97,
       "assignments": [
+        {
+          "name": "\"Time Enough at Last\" Guide",
+          "dueDate": "12/04/2026",
+          "earnedPoints": 8,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "F451 Part 1 Assessment",
           "dueDate": "12/03/2026",
