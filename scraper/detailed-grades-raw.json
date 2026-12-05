@@ -1082,9 +1082,9 @@
     "assignmentName": "Week1",
     "dateDue": "09/04/2026",
     "dueDate": "09/04/2026",
-    "earnedPoints": 35,
-    "totalPoints": 50,
-    "weight": 1,
+    "earnedPoints": 11,
+    "totalPoints": 16,
+    "weight": null,
     "graded": true
   },
   {
@@ -1297,6 +1297,22 @@
   },
   {
     "classId": "47762",
+    "assignmentId": "1688999",
+    "studentId": "1396",
+    "className": "CHEMISTRY",
+    "teacher": "Patrick Kirby",
+    "period": "3",
+    "currentGrade": 75,
+    "assignmentName": "Slime Lab",
+    "dateDue": "11/02/2026",
+    "dueDate": "11/02/2026",
+    "earnedPoints": 30,
+    "totalPoints": 30,
+    "weight": 1,
+    "graded": true
+  },
+  {
+    "classId": "47762",
     "assignmentId": "1688948",
     "studentId": "1396",
     "className": "CHEMISTRY",
@@ -1340,22 +1356,6 @@
     "dueDate": "11/02/2026",
     "earnedPoints": 0,
     "totalPoints": 20,
-    "weight": 1,
-    "graded": true
-  },
-  {
-    "classId": "47762",
-    "assignmentId": "1688999",
-    "studentId": "1396",
-    "className": "CHEMISTRY",
-    "teacher": "Patrick Kirby",
-    "period": "3",
-    "currentGrade": 75,
-    "assignmentName": "Slime Lab",
-    "dateDue": "11/02/2026",
-    "dueDate": "11/02/2026",
-    "earnedPoints": 30,
-    "totalPoints": 30,
     "weight": 1,
     "graded": true
   },
