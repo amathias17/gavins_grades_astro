@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-05T08:55:03.189Z",
+    "scrapedAt": "2026-12-06T08:41:30.155Z",
     "totalClasses": 13,
-    "totalAssignments": 287
+    "totalAssignments": 288
   },
   "classes": [
     {
@@ -652,6 +652,14 @@
           "graded": true
         },
         {
+          "name": "Jack the Ripper",
+          "dueDate": "11/02/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
+        {
           "name": "Radium Girls",
           "dueDate": "11/02/2026",
           "earnedPoints": 0,
@@ -696,14 +704,6 @@
           "dueDate": "11/02/2026",
           "earnedPoints": 0,
           "totalPoints": 10,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Jack the Ripper",
-          "dueDate": "11/02/2026",
-          "earnedPoints": 0,
-          "totalPoints": 20,
           "weight": 1,
           "graded": true
         },
@@ -1011,6 +1011,14 @@
       "period": "4",
       "currentGrade": 66,
       "assignments": [
+        {
+          "name": "HW #5 Systems of Equations",
+          "dueDate": "12/10/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": false
+        },
         {
           "name": "DM: Dec 2",
           "dueDate": "12/02/2026",
