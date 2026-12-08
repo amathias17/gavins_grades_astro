@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-07T09:39:26.650Z",
+    "scrapedAt": "2026-12-08T01:35:46.809Z",
     "totalClasses": 13,
-    "totalAssignments": 288
+    "totalAssignments": 294
   },
   "classes": [
     {
@@ -30,6 +30,22 @@
         {
           "name": "Leader in Me pg 20-29",
           "dueDate": "10/29/2026",
+          "earnedPoints": 100,
+          "totalPoints": 100,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Leader in Me Lesson 4.6",
+          "dueDate": "09/28/2026",
+          "earnedPoints": 0,
+          "totalPoints": 100,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Leader in Me Lesson 5.0",
+          "dueDate": "09/28/2026",
           "earnedPoints": 100,
           "totalPoints": 100,
           "weight": 1,
@@ -103,22 +119,6 @@
           "name": "Leader in Me Lesson 4.5",
           "dueDate": "09/28/2026",
           "earnedPoints": 0,
-          "totalPoints": 100,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Leader in Me Lesson 4.6",
-          "dueDate": "09/28/2026",
-          "earnedPoints": 0,
-          "totalPoints": 100,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Leader in Me Lesson 5.0",
-          "dueDate": "09/28/2026",
-          "earnedPoints": 100,
           "totalPoints": 100,
           "weight": 1,
           "graded": true
@@ -652,6 +652,22 @@
           "graded": true
         },
         {
+          "name": "The Science of Halloween Quiz",
+          "dueDate": "11/02/2026",
+          "earnedPoints": 0,
+          "totalPoints": 35,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Properties Reading",
+          "dueDate": "11/02/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": true
+        },
+        {
           "name": "Jack the Ripper",
           "dueDate": "11/02/2026",
           "earnedPoints": 0,
@@ -688,22 +704,6 @@
           "dueDate": "11/02/2026",
           "earnedPoints": 30,
           "totalPoints": 30,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "The Science of Halloween Quiz",
-          "dueDate": "11/02/2026",
-          "earnedPoints": 0,
-          "totalPoints": 35,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Properties Reading",
-          "dueDate": "11/02/2026",
-          "earnedPoints": 0,
-          "totalPoints": 10,
           "weight": 1,
           "graded": true
         },
@@ -1009,7 +1009,7 @@
       "className": "INTRMEDIATE ALG II",
       "teacher": "Jodi Lambertus",
       "period": "4",
-      "currentGrade": 66,
+      "currentGrade": 71,
       "assignments": [
         {
           "name": "HW #5 Systems of Equations",
@@ -1022,7 +1022,7 @@
         {
           "name": "DM: Dec 2",
           "dueDate": "12/02/2026",
-          "earnedPoints": 3.3,
+          "earnedPoints": 8.3,
           "totalPoints": 10,
           "weight": 1,
           "graded": true
@@ -1249,8 +1249,32 @@
       "className": "ANATOMY & PHYSIOL",
       "teacher": "Denise Condo",
       "period": "5",
-      "currentGrade": 88,
+      "currentGrade": 87,
       "assignments": [
+        {
+          "name": "Energy and you!",
+          "dueDate": "12/07/2026",
+          "earnedPoints": 6,
+          "totalPoints": 5,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Obesity Written Conversation",
+          "dueDate": "12/07/2026",
+          "earnedPoints": 5,
+          "totalPoints": 5,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Urinary Part 1 (video w/ quest",
+          "dueDate": "12/04/2026",
+          "earnedPoints": 11,
+          "totalPoints": 16,
+          "weight": null,
+          "graded": true
+        },
         {
           "name": "Digestive System Function V. C",
           "dueDate": "12/01/2026",
@@ -1593,8 +1617,24 @@
       "className": "ASTRONOMY",
       "teacher": "James Krug",
       "period": "6",
-      "currentGrade": 72,
+      "currentGrade": 71,
       "assignments": [
+        {
+          "name": "SS Distance Lab Follow-Up",
+          "dueDate": "12/04/2026",
+          "earnedPoints": 8,
+          "totalPoints": 15,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "\"Ice Worlds\" Sky Show",
+          "dueDate": "12/04/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": false
+        },
         {
           "name": "Solar System Graph Paper Intro",
           "dueDate": "12/02/2026",
@@ -1905,7 +1945,7 @@
       "className": "WORLD STUDIES",
       "teacher": "Donald Dull Jr",
       "period": "7",
-      "currentGrade": 58,
+      "currentGrade": 60,
       "assignments": [
         {
           "name": "Ch 19-2 Eygptian Civilization",
@@ -1918,8 +1958,16 @@
         {
           "name": "CH 19-4 Bantu Migration",
           "dueDate": "12/04/2026",
-          "earnedPoints": 0,
+          "earnedPoints": 15,
           "totalPoints": 18,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Ch 19-4 European Colonialism",
+          "dueDate": "12/04/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
           "weight": 1,
           "graded": false
         },
