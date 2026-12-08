@@ -1,9 +1,25 @@
 {
   "metadata": {
-    "last_updated": "12/08/2026, 06:47 AM",
-    "count": 13
+    "last_updated": "12/08/2026, 06:19 PM",
+    "count": 15
   },
   "missing_assignments": [
+    {
+      "due_date": "12/03/2026",
+      "assignment_name": "Glass Recipes",
+      "class_name": "CHEMISTRY",
+      "teacher": "Patrick Kirby",
+      "category": "Class Work",
+      "max_points": "20"
+    },
+    {
+      "due_date": "12/02/2026",
+      "assignment_name": "What is Glass?",
+      "class_name": "CHEMISTRY",
+      "teacher": "Patrick Kirby",
+      "category": "Class Work",
+      "max_points": "20"
+    },
     {
       "due_date": "11/16/2026",
       "assignment_name": "Solutions Reading",

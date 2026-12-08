@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "12/08/2026, 06:47 AM",
+    "last_updated": "12/08/2026, 06:19 PM",
     "most_recent_date": "12/8/2026",
     "total_classes": 13
   },
@@ -32,7 +32,7 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 55,
+      "current_grade": 59,
       "letter_grade": "F"
     },
     {
@@ -92,8 +92,8 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 75,
-      "letter_grade": "C"
+      "current_grade": 66,
+      "letter_grade": "D"
     },
     {
       "class_name": "Intrmediate Alg Ii",
@@ -107,7 +107,7 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 71,
+      "current_grade": 72,
       "letter_grade": "C"
     },
     {
@@ -122,7 +122,7 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 87,
+      "current_grade": 89,
       "letter_grade": "B"
     },
     {
@@ -152,8 +152,8 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 71,
-      "letter_grade": "C"
+      "current_grade": 66,
+      "letter_grade": "D"
     },
     {
       "class_name": "Mod Film & Culture",
@@ -2174,7 +2174,7 @@
       "12/5/2026": 55,
       "12/6/2026": 55,
       "12/7/2026": 55,
-      "12/8/2026": 55
+      "12/8/2026": 59
     },
     "Heroes & Monsters": {
       "8/25/2026": null,
@@ -2512,7 +2512,7 @@
       "12/5/2026": 66,
       "12/6/2026": 66,
       "12/7/2026": 66,
-      "12/8/2026": 71
+      "12/8/2026": 72
     },
     "Anatomy & Physiol": {
       "8/25/2026": null,
@@ -2602,7 +2602,7 @@
       "12/5/2026": 88,
       "12/6/2026": 88,
       "12/7/2026": 88,
-      "12/8/2026": 87
+      "12/8/2026": 89
     },
     "Science Of Science Fiction": {
       "8/25/2026": null,
@@ -2782,7 +2782,7 @@
       "12/5/2026": 72,
       "12/6/2026": 72,
       "12/7/2026": 72,
-      "12/8/2026": 71
+      "12/8/2026": 66
     },
     "Mod Film & Culture": {
       "8/25/2026": null,
@@ -3077,10 +3077,10 @@
       "12/5/2026": 75,
       "12/6/2026": 75,
       "12/7/2026": 75,
-      "12/8/2026": 75
+      "12/8/2026": 66
     }
   },
-  "overall_average": 77,
+  "overall_average": 76,
   "average_history": {
     "11/24/2025": 84,
     "11/25/2025": 84,
@@ -3442,7 +3442,7 @@
     "12/5/2026": 76,
     "12/6/2026": 76,
     "12/7/2026": 76,
-    "12/8/2026": 77
+    "12/8/2026": 76
   },
   "streak": 0,
   "streak_history": {

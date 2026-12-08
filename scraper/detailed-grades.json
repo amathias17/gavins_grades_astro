@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-08T11:47:01.278Z",
+    "scrapedAt": "2026-12-08T23:19:26.187Z",
     "totalClasses": 13,
-    "totalAssignments": 294
+    "totalAssignments": 300
   },
   "classes": [
     {
@@ -129,7 +129,7 @@
       "className": "ENVIRON SCIENCE    1",
       "teacher": "Megan Kutruff",
       "period": "1",
-      "currentGrade": 55,
+      "currentGrade": 59,
       "assignments": [
         {
           "name": "Non-renewable Energy Notes",
@@ -140,20 +140,20 @@
           "graded": false
         },
         {
+          "name": "Marine Ecosystems Test",
+          "dueDate": "11/19/2026",
+          "earnedPoints": 31,
+          "totalPoints": 40,
+          "weight": 1,
+          "graded": true
+        },
+        {
           "name": "OBIS Exploration",
           "dueDate": "11/10/2026",
           "earnedPoints": 0,
           "totalPoints": 30,
           "weight": 1,
           "graded": true
-        },
-        {
-          "name": "Harborview Reflection",
-          "dueDate": "11/10/2026",
-          "earnedPoints": 0,
-          "totalPoints": 20,
-          "weight": 1,
-          "graded": false
         },
         {
           "name": "Harborview Discussion & Notes",
@@ -561,13 +561,37 @@
       "className": "CHEMISTRY",
       "teacher": "Patrick Kirby",
       "period": "3",
-      "currentGrade": 75,
+      "currentGrade": 66,
       "assignments": [
         {
-          "name": "Solutions Reading",
+          "name": "Glass Recipes",
           "dueDate": null,
           "earnedPoints": 0,
-          "totalPoints": 10,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "What is Glass?",
+          "dueDate": null,
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Glass Recipes",
+          "dueDate": "12/03/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "What is Glass?",
+          "dueDate": "12/02/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
           "weight": 1,
           "graded": true
         },
@@ -620,18 +644,18 @@
           "graded": true
         },
         {
-          "name": "ECM Reading",
-          "dueDate": "11/09/2026",
-          "earnedPoints": 0,
-          "totalPoints": 10,
-          "weight": 1,
-          "graded": true
-        },
-        {
           "name": "Properties Quiz",
           "dueDate": "11/09/2026",
           "earnedPoints": 28,
           "totalPoints": 30,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "ECM Reading",
+          "dueDate": "11/09/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
           "weight": 1,
           "graded": true
         },
@@ -838,10 +862,10 @@
         {
           "name": "Units Reading",
           "dueDate": "10/05/2026",
-          "earnedPoints": 11,
-          "totalPoints": 16,
-          "weight": null,
-          "graded": true
+          "earnedPoints": 0,
+          "totalPoints": 0,
+          "weight": 1,
+          "graded": false
         },
         {
           "name": "Careers in Chemistry",
@@ -1009,7 +1033,7 @@
       "className": "INTRMEDIATE ALG II",
       "teacher": "Jodi Lambertus",
       "period": "4",
-      "currentGrade": 71,
+      "currentGrade": 72,
       "assignments": [
         {
           "name": "HW #5 Systems of Equations",
@@ -1022,7 +1046,7 @@
         {
           "name": "DM: Dec 2",
           "dueDate": "12/02/2026",
-          "earnedPoints": 8.3,
+          "earnedPoints": 9.3,
           "totalPoints": 10,
           "weight": 1,
           "graded": true
@@ -1249,8 +1273,40 @@
       "className": "ANATOMY & PHYSIOL",
       "teacher": "Denise Condo",
       "period": "5",
-      "currentGrade": 87,
+      "currentGrade": 89,
       "assignments": [
+        {
+          "name": "Urinary System DRA/color code",
+          "dueDate": "12/10/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "Funct.  Anat. Urinary system",
+          "dueDate": "12/09/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "Bladder Lab",
+          "dueDate": "12/08/2026",
+          "earnedPoints": 6,
+          "totalPoints": 5,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Urinary system noteshell",
+          "dueDate": "12/08/2026",
+          "earnedPoints": 0,
+          "totalPoints": 5,
+          "weight": 1,
+          "graded": false
+        },
         {
           "name": "Energy and you!",
           "dueDate": "12/07/2026",
@@ -1617,7 +1673,7 @@
       "className": "ASTRONOMY",
       "teacher": "James Krug",
       "period": "6",
-      "currentGrade": 71,
+      "currentGrade": 66,
       "assignments": [
         {
           "name": "SS Distance Lab Follow-Up",
@@ -1630,10 +1686,10 @@
         {
           "name": "\"Ice Worlds\" Sky Show",
           "dueDate": "12/04/2026",
-          "earnedPoints": 0,
+          "earnedPoints": 19,
           "totalPoints": 20,
           "weight": 1,
-          "graded": false
+          "graded": true
         },
         {
           "name": "Solar System Graph Paper Intro",
@@ -1947,14 +2003,6 @@
       "period": "7",
       "currentGrade": 60,
       "assignments": [
-        {
-          "name": "Ch 19-2 Eygptian Civilization",
-          "dueDate": "11/13/2026",
-          "earnedPoints": 0,
-          "totalPoints": 50,
-          "weight": 1,
-          "graded": true
-        },
         {
           "name": "CH 19-4 Bantu Migration",
           "dueDate": "12/04/2026",
