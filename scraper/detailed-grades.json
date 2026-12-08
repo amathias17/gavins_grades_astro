@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-08T01:35:46.809Z",
+    "scrapedAt": "2026-12-08T06:39:14.598Z",
     "totalClasses": 13,
     "totalAssignments": 294
   },
@@ -1270,9 +1270,9 @@
         {
           "name": "Urinary Part 1 (video w/ quest",
           "dueDate": "12/04/2026",
-          "earnedPoints": 11,
-          "totalPoints": 16,
-          "weight": null,
+          "earnedPoints": 6,
+          "totalPoints": 10,
+          "weight": 1,
           "graded": true
         },
         {
