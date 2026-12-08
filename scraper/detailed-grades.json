@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-08T06:39:14.598Z",
+    "scrapedAt": "2026-12-08T11:47:01.278Z",
     "totalClasses": 13,
     "totalAssignments": 294
   },
@@ -30,22 +30,6 @@
         {
           "name": "Leader in Me pg 20-29",
           "dueDate": "10/29/2026",
-          "earnedPoints": 100,
-          "totalPoints": 100,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Leader in Me Lesson 4.6",
-          "dueDate": "09/28/2026",
-          "earnedPoints": 0,
-          "totalPoints": 100,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Leader in Me Lesson 5.0",
-          "dueDate": "09/28/2026",
           "earnedPoints": 100,
           "totalPoints": 100,
           "weight": 1,
@@ -119,6 +103,22 @@
           "name": "Leader in Me Lesson 4.5",
           "dueDate": "09/28/2026",
           "earnedPoints": 0,
+          "totalPoints": 100,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Leader in Me Lesson 4.6",
+          "dueDate": "09/28/2026",
+          "earnedPoints": 0,
+          "totalPoints": 100,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Leader in Me Lesson 5.0",
+          "dueDate": "09/28/2026",
+          "earnedPoints": 100,
           "totalPoints": 100,
           "weight": 1,
           "graded": true
@@ -620,18 +620,18 @@
           "graded": true
         },
         {
-          "name": "Properties Quiz",
-          "dueDate": "11/09/2026",
-          "earnedPoints": 28,
-          "totalPoints": 30,
-          "weight": 1,
-          "graded": true
-        },
-        {
           "name": "ECM Reading",
           "dueDate": "11/09/2026",
           "earnedPoints": 0,
           "totalPoints": 10,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Properties Quiz",
+          "dueDate": "11/09/2026",
+          "earnedPoints": 28,
+          "totalPoints": 30,
           "weight": 1,
           "graded": true
         },
@@ -838,10 +838,10 @@
         {
           "name": "Units Reading",
           "dueDate": "10/05/2026",
-          "earnedPoints": 0,
-          "totalPoints": 0,
-          "weight": 1,
-          "graded": false
+          "earnedPoints": 11,
+          "totalPoints": 16,
+          "weight": null,
+          "graded": true
         },
         {
           "name": "Careers in Chemistry",
