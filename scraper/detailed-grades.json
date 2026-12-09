@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-08T23:19:26.187Z",
+    "scrapedAt": "2026-12-09T12:31:39.459Z",
     "totalClasses": 13,
     "totalAssignments": 300
   },
@@ -30,46 +30,6 @@
         {
           "name": "Leader in Me pg 20-29",
           "dueDate": "10/29/2026",
-          "earnedPoints": 100,
-          "totalPoints": 100,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Leader In Me Lesson 1.1",
-          "dueDate": "09/28/2026",
-          "earnedPoints": 100,
-          "totalPoints": 100,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Leader In Me Lesson 1.2",
-          "dueDate": "09/28/2026",
-          "earnedPoints": 11,
-          "totalPoints": 12,
-          "weight": null,
-          "graded": true
-        },
-        {
-          "name": "Leader in Me Lesson 2.1",
-          "dueDate": "09/28/2026",
-          "earnedPoints": 100,
-          "totalPoints": 100,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Leader in Me Lesson 2.2",
-          "dueDate": "09/28/2026",
-          "earnedPoints": 100,
-          "totalPoints": 100,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Leader in Me Lesson 3.1",
-          "dueDate": "09/28/2026",
           "earnedPoints": 100,
           "totalPoints": 100,
           "weight": 1,
@@ -117,6 +77,46 @@
         },
         {
           "name": "Leader in Me Lesson 5.0",
+          "dueDate": "09/28/2026",
+          "earnedPoints": 100,
+          "totalPoints": 100,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Leader In Me Lesson 1.1",
+          "dueDate": "09/28/2026",
+          "earnedPoints": 100,
+          "totalPoints": 100,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Leader In Me Lesson 1.2",
+          "dueDate": "09/28/2026",
+          "earnedPoints": 11,
+          "totalPoints": 12,
+          "weight": null,
+          "graded": true
+        },
+        {
+          "name": "Leader in Me Lesson 2.1",
+          "dueDate": "09/28/2026",
+          "earnedPoints": 100,
+          "totalPoints": 100,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Leader in Me Lesson 2.2",
+          "dueDate": "09/28/2026",
+          "earnedPoints": 100,
+          "totalPoints": 100,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Leader in Me Lesson 3.1",
           "dueDate": "09/28/2026",
           "earnedPoints": 100,
           "totalPoints": 100,
@@ -662,9 +662,9 @@
         {
           "name": "Intensive vs. Extensive",
           "dueDate": "11/05/2026",
-          "earnedPoints": 20,
-          "totalPoints": 20,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 3,
+          "weight": null,
           "graded": true
         },
         {
@@ -1694,9 +1694,9 @@
         {
           "name": "Solar System Graph Paper Intro",
           "dueDate": "12/02/2026",
-          "earnedPoints": 15,
-          "totalPoints": 15,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 3,
+          "weight": null,
           "graded": true
         },
         {
@@ -1862,9 +1862,9 @@
         {
           "name": "\"Violent Universe\" Sky Show",
           "dueDate": "10/08/2026",
-          "earnedPoints": 21,
-          "totalPoints": 21,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 3,
+          "weight": null,
           "graded": true
         },
         {
