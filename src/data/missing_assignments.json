@@ -1,9 +1,17 @@
 {
   "metadata": {
-    "last_updated": "12/09/2026, 07:31 AM",
-    "count": 15
+    "last_updated": "12/09/2026, 09:40 PM",
+    "count": 16
   },
   "missing_assignments": [
+    {
+      "due_date": "12/04/2026",
+      "assignment_name": "Ch 19-4 European Colonialism",
+      "class_name": "WORLD STUDIES",
+      "teacher": "Donald Dull Jr",
+      "category": "Class Work",
+      "max_points": "10"
+    },
     {
       "due_date": "12/03/2026",
       "assignment_name": "Glass Recipes",
