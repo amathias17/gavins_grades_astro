@@ -1,9 +1,17 @@
 {
   "metadata": {
-    "last_updated": "12/11/2026, 04:58 AM",
-    "count": 17
+    "last_updated": "12/11/2026, 11:15 AM",
+    "count": 18
   },
   "missing_assignments": [
+    {
+      "due_date": "12/11/2026",
+      "assignment_name": "Winter R&D Project (150 points!)",
+      "class_name": "CHEMISTRY",
+      "teacher": "Patrick Kirby",
+      "category": "Class Work",
+      "max_points": "150"
+    },
     {
       "due_date": "12/04/2026",
       "assignment_name": "Nuclear energy (Pros/Cons)",
