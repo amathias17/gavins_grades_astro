@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-10T15:13:30.768Z",
+    "scrapedAt": "2026-12-11T05:33:49.064Z",
     "totalClasses": 13,
-    "totalAssignments": 305
+    "totalAssignments": 307
   },
   "classes": [
     {
@@ -30,6 +30,14 @@
         {
           "name": "Leader in Me pg 20-29",
           "dueDate": "10/29/2026",
+          "earnedPoints": 100,
+          "totalPoints": 100,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Leader In Me Lesson 1.1",
+          "dueDate": "09/28/2026",
           "earnedPoints": 100,
           "totalPoints": 100,
           "weight": 1,
@@ -114,14 +122,6 @@
           "totalPoints": 100,
           "weight": 1,
           "graded": true
-        },
-        {
-          "name": "Leader In Me Lesson 1.1",
-          "dueDate": "09/28/2026",
-          "earnedPoints": 100,
-          "totalPoints": 100,
-          "weight": 1,
-          "graded": true
         }
       ]
     },
@@ -129,13 +129,37 @@
       "className": "ENVIRON SCIENCE    1",
       "teacher": "Megan Kutruff",
       "period": "1",
-      "currentGrade": 59,
+      "currentGrade": 54,
       "assignments": [
+        {
+          "name": "Nuclear energy (Pros/Cons)",
+          "dueDate": "12/04/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "Non-renewable Energy Poster",
           "dueDate": "12/10/2026",
           "earnedPoints": 0,
           "totalPoints": 35,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "Nuclear energy (Pros/Cons)",
+          "dueDate": "12/04/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "NOVA Video Questions",
+          "dueDate": "12/02/2026",
+          "earnedPoints": 0,
+          "totalPoints": 15,
           "weight": 1,
           "graded": false
         },
@@ -571,14 +595,6 @@
       "period": "3",
       "currentGrade": 66,
       "assignments": [
-        {
-          "name": "Glass Recipes",
-          "dueDate": null,
-          "earnedPoints": 0,
-          "totalPoints": 20,
-          "weight": 1,
-          "graded": true
-        },
         {
           "name": "Winter R&D Project (150 points!)",
           "dueDate": "12/11/2026",
@@ -1326,9 +1342,9 @@
         {
           "name": "Urinary Exit Slip",
           "dueDate": "12/08/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 4,
+          "totalPoints": 5,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1697,15 +1713,15 @@
       "className": "ASTRONOMY",
       "teacher": "James Krug",
       "period": "6",
-      "currentGrade": 66,
+      "currentGrade": 68,
       "assignments": [
         {
           "name": "INDIV. EXAM #3:",
           "dueDate": "12/08/2026",
-          "earnedPoints": 0,
+          "earnedPoints": 50,
           "totalPoints": 65,
           "weight": 1,
-          "graded": false
+          "graded": true
         },
         {
           "name": "SS Distance Lab Follow-Up",
