@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-13T04:06:35.017Z",
+    "scrapedAt": "2026-12-13T08:22:22.431Z",
     "totalClasses": 13,
     "totalAssignments": 308
   },
@@ -1934,9 +1934,9 @@
         {
           "name": "Summer Sky Drawing",
           "dueDate": "10/06/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 15,
+          "totalPoints": 15,
+          "weight": 1,
           "graded": true
         },
         {
