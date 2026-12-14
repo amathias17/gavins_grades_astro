@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-14T08:53:03.239Z",
+    "scrapedAt": "2026-12-14T15:26:56.135Z",
     "totalClasses": 13,
-    "totalAssignments": 309
+    "totalAssignments": 312
   },
   "classes": [
     {
@@ -796,7 +796,7 @@
           "graded": true
         },
         {
-          "name": "MP1 Exam Study Guide",
+          "name": "APEs Quiz",
           "dueDate": "10/19/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -804,7 +804,7 @@
           "graded": false
         },
         {
-          "name": "APEs Quiz",
+          "name": "MP1 Exam Study Guide",
           "dueDate": "10/19/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -836,7 +836,7 @@
           "graded": false
         },
         {
-          "name": "APEs Playbook",
+          "name": "Units Quiz",
           "dueDate": "10/12/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -844,7 +844,7 @@
           "graded": false
         },
         {
-          "name": "Units Quiz",
+          "name": "APEs Playbook",
           "dueDate": "10/12/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -2076,6 +2076,22 @@
       "currentGrade": 58,
       "assignments": [
         {
+          "name": "Ch 20-1 Health Care Issues",
+          "dueDate": "12/11/2026",
+          "earnedPoints": 0,
+          "totalPoints": 6,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "Ch 20-1 Economic Barriers",
+          "dueDate": "12/11/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": false
+        },
+        {
           "name": "CH 19-4 Bantu Migration",
           "dueDate": "12/04/2026",
           "earnedPoints": 15,
@@ -2395,6 +2411,14 @@
       "period": "8",
       "currentGrade": 97,
       "assignments": [
+        {
+          "name": "F451 Notes Pages 67-106",
+          "dueDate": "12/16/2026",
+          "earnedPoints": 0,
+          "totalPoints": 25,
+          "weight": 1,
+          "graded": false
+        },
         {
           "name": "\"Time Enough at Last\" Guide",
           "dueDate": "12/04/2026",
