@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-14T03:31:19.964Z",
+    "scrapedAt": "2026-12-14T08:53:03.239Z",
     "totalClasses": 13,
     "totalAssignments": 309
   },
@@ -142,9 +142,9 @@
         {
           "name": "Nuclear energy (Pros/Cons)",
           "dueDate": "12/04/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
           "graded": true
         },
         {
@@ -190,9 +190,9 @@
         {
           "name": "Plastic Pathways",
           "dueDate": "11/04/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
           "graded": true
         },
         {
@@ -678,9 +678,9 @@
         {
           "name": "Properties Quiz",
           "dueDate": "11/09/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 28,
+          "totalPoints": 30,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1406,9 +1406,9 @@
         {
           "name": "Tissue Quiz",
           "dueDate": "11/05/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 21,
+          "totalPoints": 25,
+          "weight": 1,
           "graded": true
         },
         {
