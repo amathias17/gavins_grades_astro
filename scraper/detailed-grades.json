@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-13T08:22:22.431Z",
+    "scrapedAt": "2026-12-14T03:31:19.964Z",
     "totalClasses": 13,
-    "totalAssignments": 308
+    "totalAssignments": 309
   },
   "classes": [
     {
@@ -142,9 +142,9 @@
         {
           "name": "Nuclear energy (Pros/Cons)",
           "dueDate": "12/04/2026",
-          "earnedPoints": 0,
-          "totalPoints": 20,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -190,9 +190,9 @@
         {
           "name": "Plastic Pathways",
           "dueDate": "11/04/2026",
-          "earnedPoints": 0,
-          "totalPoints": 20,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -678,9 +678,9 @@
         {
           "name": "Properties Quiz",
           "dueDate": "11/09/2026",
-          "earnedPoints": 28,
-          "totalPoints": 30,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -836,7 +836,7 @@
           "graded": false
         },
         {
-          "name": "Units Quiz",
+          "name": "APEs Playbook",
           "dueDate": "10/12/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -844,7 +844,7 @@
           "graded": false
         },
         {
-          "name": "APEs Playbook",
+          "name": "Units Quiz",
           "dueDate": "10/12/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1406,9 +1406,9 @@
         {
           "name": "Tissue Quiz",
           "dueDate": "11/05/2026",
-          "earnedPoints": 21,
-          "totalPoints": 25,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -1729,8 +1729,16 @@
       "className": "ASTRONOMY",
       "teacher": "James Krug",
       "period": "6",
-      "currentGrade": 68,
+      "currentGrade": 69,
       "assignments": [
+        {
+          "name": "\"Exoplanets\" Sky Show",
+          "dueDate": "12/11/2026",
+          "earnedPoints": 20,
+          "totalPoints": 21,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "INDIV. EXAM #3:",
           "dueDate": "12/08/2026",
