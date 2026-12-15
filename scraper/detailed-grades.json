@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-15T14:55:10.780Z",
+    "scrapedAt": "2026-12-15T20:09:00.858Z",
     "totalClasses": 13,
-    "totalAssignments": 314
+    "totalAssignments": 317
   },
   "classes": [
     {
@@ -597,22 +597,6 @@
       "assignments": [
         {
           "name": "Tollens Reagent Reading",
-          "dueDate": null,
-          "earnedPoints": 0,
-          "totalPoints": 20,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Winter R&D Project (150 points!)",
-          "dueDate": null,
-          "earnedPoints": 0,
-          "totalPoints": 150,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Tollens Reagent Reading",
           "dueDate": "12/14/2026",
           "earnedPoints": 0,
           "totalPoints": 20,
@@ -1081,8 +1065,16 @@
       "className": "INTRMEDIATE ALG II",
       "teacher": "Jodi Lambertus",
       "period": "4",
-      "currentGrade": 66,
+      "currentGrade": 61,
       "assignments": [
+        {
+          "name": "HW #6 Systems by Elimination",
+          "dueDate": "12/15/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "HW #6 Systems by Elimination",
           "dueDate": "12/15/2026",
@@ -1329,11 +1321,51 @@
       "className": "ANATOMY & PHYSIOL",
       "teacher": "Denise Condo",
       "period": "5",
-      "currentGrade": 82,
+      "currentGrade": 83,
       "assignments": [
+        {
+          "name": "Human Blood",
+          "dueDate": "12/15/2026",
+          "earnedPoints": 0,
+          "totalPoints": 30,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "Human Blood",
+          "dueDate": "12/15/2026",
+          "earnedPoints": 0,
+          "totalPoints": 30,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "DRA = Blood Substitutes",
+          "dueDate": "12/15/2026",
+          "earnedPoints": 0,
+          "totalPoints": 5,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "Blood notes",
+          "dueDate": "12/15/2026",
+          "earnedPoints": 5,
+          "totalPoints": 5,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "Urinary System DRA/color code",
           "dueDate": "12/10/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "Funct.  Anat. Urinary system",
+          "dueDate": "12/09/2026",
           "earnedPoints": 0,
           "totalPoints": 10,
           "weight": 1,
@@ -1346,14 +1378,6 @@
           "totalPoints": 20,
           "weight": 1,
           "graded": true
-        },
-        {
-          "name": "Funct.  Anat. Urinary system",
-          "dueDate": "12/09/2026",
-          "earnedPoints": 0,
-          "totalPoints": 10,
-          "weight": 1,
-          "graded": false
         },
         {
           "name": "Bladder Lab",

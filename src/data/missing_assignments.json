@@ -1,9 +1,25 @@
 {
   "metadata": {
-    "last_updated": "12/15/2026, 09:55 AM",
-    "count": 22
+    "last_updated": "12/15/2026, 03:09 PM",
+    "count": 24
   },
   "missing_assignments": [
+    {
+      "due_date": "12/15/2026",
+      "assignment_name": "Human Blood",
+      "class_name": "ANATOMY & PHYSIOL",
+      "teacher": "Denise Condo",
+      "category": "Lab",
+      "max_points": "30"
+    },
+    {
+      "due_date": "12/15/2026",
+      "assignment_name": "HW #6 Systems by Elimination",
+      "class_name": "INTRMEDIATE ALG II",
+      "teacher": "Jodi Lambertus",
+      "category": "Homework",
+      "max_points": "10"
+    },
     {
       "due_date": "12/14/2026",
       "assignment_name": "Tollens Reagent Reading",
