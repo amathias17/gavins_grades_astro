@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "12/15/2026, 04:46 AM",
-    "count": 20
+    "last_updated": "12/15/2026, 09:55 AM",
+    "count": 22
   },
   "missing_assignments": [
     {
@@ -19,6 +19,22 @@
       "teacher": "Patrick Kirby",
       "category": "Class Work",
       "max_points": "150"
+    },
+    {
+      "due_date": "12/11/2026",
+      "assignment_name": "Ch 20-1 Health Care Issues",
+      "class_name": "WORLD STUDIES",
+      "teacher": "Donald Dull Jr",
+      "category": "Class Work",
+      "max_points": "6"
+    },
+    {
+      "due_date": "12/11/2026",
+      "assignment_name": "Ch 20-1 Economic Barriers",
+      "class_name": "WORLD STUDIES",
+      "teacher": "Donald Dull Jr",
+      "category": "Class Work",
+      "max_points": "10"
     },
     {
       "due_date": "12/10/2026",

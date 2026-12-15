@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "12/15/2026, 04:46 AM",
+    "last_updated": "12/15/2026, 09:55 AM",
     "most_recent_date": "12/15/2026",
     "total_classes": 13
   },
@@ -182,7 +182,7 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 58,
+      "current_grade": 54,
       "letter_grade": "F"
     },
     {
@@ -3039,7 +3039,7 @@
       "12/12/2026": 58,
       "12/13/2026": 58,
       "12/14/2026": 58,
-      "12/15/2026": 58
+      "12/15/2026": 54
     },
     "English 11": {
       "8/25/2026": null,
