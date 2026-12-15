@@ -1,9 +1,17 @@
 {
   "metadata": {
-    "last_updated": "12/14/2026, 10:26 AM",
-    "count": 19
+    "last_updated": "12/15/2026, 04:46 AM",
+    "count": 20
   },
   "missing_assignments": [
+    {
+      "due_date": "12/14/2026",
+      "assignment_name": "Tollens Reagent Reading",
+      "class_name": "CHEMISTRY",
+      "teacher": "Patrick Kirby",
+      "category": "Class Work",
+      "max_points": "20"
+    },
     {
       "due_date": "12/11/2026",
       "assignment_name": "Winter R&D Project (150 points!)",

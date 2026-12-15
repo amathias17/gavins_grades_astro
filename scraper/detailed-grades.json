@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-14T15:26:56.135Z",
+    "scrapedAt": "2026-12-15T09:46:53.718Z",
     "totalClasses": 13,
-    "totalAssignments": 312
+    "totalAssignments": 314
   },
   "classes": [
     {
@@ -593,13 +593,29 @@
       "className": "CHEMISTRY",
       "teacher": "Patrick Kirby",
       "period": "3",
-      "currentGrade": 46,
+      "currentGrade": 45,
       "assignments": [
+        {
+          "name": "Tollens Reagent Reading",
+          "dueDate": null,
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "Winter R&D Project (150 points!)",
           "dueDate": null,
           "earnedPoints": 0,
           "totalPoints": 150,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Tollens Reagent Reading",
+          "dueDate": "12/14/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
           "weight": 1,
           "graded": true
         },
@@ -796,7 +812,7 @@
           "graded": true
         },
         {
-          "name": "APEs Quiz",
+          "name": "MP1 Exam Study Guide",
           "dueDate": "10/19/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -804,7 +820,7 @@
           "graded": false
         },
         {
-          "name": "MP1 Exam Study Guide",
+          "name": "APEs Quiz",
           "dueDate": "10/19/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1068,12 +1084,12 @@
       "currentGrade": 66,
       "assignments": [
         {
-          "name": "HW #5 Systems of Equations",
-          "dueDate": "12/10/2026",
+          "name": "HW #6 Systems by Elimination",
+          "dueDate": "12/15/2026",
           "earnedPoints": 0,
           "totalPoints": 10,
           "weight": 1,
-          "graded": true
+          "graded": false
         },
         {
           "name": "HW #5 Systems of Equations",
@@ -1324,20 +1340,20 @@
           "graded": false
         },
         {
-          "name": "Funct.  Anat. Urinary system",
-          "dueDate": "12/09/2026",
-          "earnedPoints": 0,
-          "totalPoints": 10,
-          "weight": 1,
-          "graded": false
-        },
-        {
           "name": "Kidney Dialysis Simulation",
           "dueDate": "12/09/2026",
           "earnedPoints": 16,
           "totalPoints": 20,
           "weight": 1,
           "graded": true
+        },
+        {
+          "name": "Funct.  Anat. Urinary system",
+          "dueDate": "12/09/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": false
         },
         {
           "name": "Bladder Lab",
