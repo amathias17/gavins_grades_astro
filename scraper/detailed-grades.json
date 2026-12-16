@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-16T09:05:38.358Z",
+    "scrapedAt": "2026-12-16T12:12:16.219Z",
     "totalClasses": 13,
-    "totalAssignments": 317
+    "totalAssignments": 318
   },
   "classes": [
     {
@@ -142,9 +142,9 @@
         {
           "name": "Nuclear energy (Pros/Cons)",
           "dueDate": "12/04/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1076,6 +1076,14 @@
           "graded": true
         },
         {
+          "name": "HW #7 Systems of 3 Equations",
+          "dueDate": "12/18/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": false
+        },
+        {
           "name": "HW #6 Systems by Elimination",
           "dueDate": "12/15/2026",
           "earnedPoints": 0,
@@ -1364,20 +1372,20 @@
           "graded": false
         },
         {
-          "name": "Funct.  Anat. Urinary system",
-          "dueDate": "12/09/2026",
-          "earnedPoints": 0,
-          "totalPoints": 10,
-          "weight": 1,
-          "graded": false
-        },
-        {
           "name": "Kidney Dialysis Simulation",
           "dueDate": "12/09/2026",
           "earnedPoints": 16,
           "totalPoints": 20,
           "weight": 1,
           "graded": true
+        },
+        {
+          "name": "Funct.  Anat. Urinary system",
+          "dueDate": "12/09/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": false
         },
         {
           "name": "Bladder Lab",
@@ -1438,9 +1446,9 @@
         {
           "name": "Thin slide tattoos/ skin",
           "dueDate": "11/06/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 5,
+          "totalPoints": 5,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1718,9 +1726,9 @@
         {
           "name": "Organization C.M and notes",
           "dueDate": "09/09/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 15,
+          "totalPoints": 15,
+          "weight": 1,
           "graded": true
         },
         {
@@ -2134,9 +2142,9 @@
         {
           "name": "CH 19-4 Bantu Migration",
           "dueDate": "12/04/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 15,
+          "totalPoints": 18,
+          "weight": 1,
           "graded": true
         },
         {
