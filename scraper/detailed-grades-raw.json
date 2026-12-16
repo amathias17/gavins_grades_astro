@@ -282,9 +282,9 @@
     "assignmentName": "Nuclear energy (Pros/Cons)",
     "dateDue": "12/04/2026",
     "dueDate": "12/04/2026",
-    "earnedPoints": 0,
-    "totalPoints": 20,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
@@ -2625,22 +2625,6 @@
   },
   {
     "classId": "47705",
-    "assignmentId": "1707358",
-    "studentId": "1396",
-    "className": "ANATOMY & PHYSIOL",
-    "teacher": "Denise Condo",
-    "period": "5",
-    "currentGrade": 83,
-    "assignmentName": "Kidney Dialysis Simulation",
-    "dateDue": "12/09/2026",
-    "dueDate": "12/09/2026",
-    "earnedPoints": 16,
-    "totalPoints": 20,
-    "weight": 1,
-    "graded": true
-  },
-  {
-    "classId": "47705",
     "assignmentId": "1706271",
     "studentId": "1396",
     "className": "ANATOMY & PHYSIOL",
@@ -2654,6 +2638,22 @@
     "totalPoints": 10,
     "weight": 1,
     "graded": false
+  },
+  {
+    "classId": "47705",
+    "assignmentId": "1707358",
+    "studentId": "1396",
+    "className": "ANATOMY & PHYSIOL",
+    "teacher": "Denise Condo",
+    "period": "5",
+    "currentGrade": 83,
+    "assignmentName": "Kidney Dialysis Simulation",
+    "dateDue": "12/09/2026",
+    "dueDate": "12/09/2026",
+    "earnedPoints": 16,
+    "totalPoints": 20,
+    "weight": 1,
+    "graded": true
   },
   {
     "classId": "47705",
@@ -2778,9 +2778,9 @@
     "assignmentName": "Thin slide tattoos/ skin",
     "dateDue": "11/06/2026",
     "dueDate": "11/06/2026",
-    "earnedPoints": 5,
-    "totalPoints": 5,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
@@ -3338,9 +3338,9 @@
     "assignmentName": "Organization C.M and notes",
     "dateDue": "09/09/2026",
     "dueDate": "09/09/2026",
-    "earnedPoints": 15,
-    "totalPoints": 15,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
@@ -4138,9 +4138,9 @@
     "assignmentName": "CH 19-4 Bantu Migration",
     "dateDue": "12/04/2026",
     "dueDate": "12/04/2026",
-    "earnedPoints": 15,
-    "totalPoints": 18,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
