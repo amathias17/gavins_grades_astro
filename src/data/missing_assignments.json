@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "12/16/2026, 07:12 AM",
-    "count": 24
+    "last_updated": "12/16/2026, 03:55 PM",
+    "count": 23
   },
   "missing_assignments": [
     {
@@ -171,14 +171,6 @@
       "teacher": "Megan Kutruff",
       "category": "Class Work",
       "max_points": "30"
-    },
-    {
-      "due_date": "11/02/2026",
-      "assignment_name": "HW #2 SIF & SF",
-      "class_name": "INTRMEDIATE ALG II",
-      "teacher": "Jodi Lambertus",
-      "category": "Homework",
-      "max_points": "10"
     },
     {
       "due_date": "11/02/2026",

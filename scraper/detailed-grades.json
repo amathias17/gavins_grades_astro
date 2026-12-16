@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-16T12:12:16.219Z",
+    "scrapedAt": "2026-12-16T20:55:15.780Z",
     "totalClasses": 13,
     "totalAssignments": 318
   },
@@ -836,7 +836,7 @@
           "graded": false
         },
         {
-          "name": "Units Quiz",
+          "name": "APEs Playbook",
           "dueDate": "10/12/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -844,7 +844,7 @@
           "graded": false
         },
         {
-          "name": "APEs Playbook",
+          "name": "Units Quiz",
           "dueDate": "10/12/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1065,7 +1065,7 @@
       "className": "INTRMEDIATE ALG II",
       "teacher": "Jodi Lambertus",
       "period": "4",
-      "currentGrade": 61,
+      "currentGrade": 67,
       "assignments": [
         {
           "name": "HW #6 Systems by Elimination",
@@ -1174,7 +1174,7 @@
         {
           "name": "HW #2 SIF & SF",
           "dueDate": "11/02/2026",
-          "earnedPoints": 0,
+          "earnedPoints": 8,
           "totalPoints": 10,
           "weight": 1,
           "graded": true
@@ -1372,20 +1372,20 @@
           "graded": false
         },
         {
-          "name": "Kidney Dialysis Simulation",
-          "dueDate": "12/09/2026",
-          "earnedPoints": 16,
-          "totalPoints": 20,
-          "weight": 1,
-          "graded": true
-        },
-        {
           "name": "Funct.  Anat. Urinary system",
           "dueDate": "12/09/2026",
           "earnedPoints": 0,
           "totalPoints": 10,
           "weight": 1,
           "graded": false
+        },
+        {
+          "name": "Kidney Dialysis Simulation",
+          "dueDate": "12/09/2026",
+          "earnedPoints": 16,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
         },
         {
           "name": "Bladder Lab",
