@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-16T20:55:15.780Z",
+    "scrapedAt": "2026-12-17T01:16:56.092Z",
     "totalClasses": 13,
-    "totalAssignments": 318
+    "totalAssignments": 320
   },
   "classes": [
     {
@@ -836,7 +836,7 @@
           "graded": false
         },
         {
-          "name": "APEs Playbook",
+          "name": "Units Quiz",
           "dueDate": "10/12/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -844,7 +844,7 @@
           "graded": false
         },
         {
-          "name": "Units Quiz",
+          "name": "APEs Playbook",
           "dueDate": "10/12/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1777,8 +1777,16 @@
       "className": "ASTRONOMY",
       "teacher": "James Krug",
       "period": "6",
-      "currentGrade": 69,
+      "currentGrade": 70,
       "assignments": [
+        {
+          "name": "Winter Sky Drawing",
+          "dueDate": "12/15/2026",
+          "earnedPoints": 15,
+          "totalPoints": 15,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "\"Exoplanets\" Sky Show",
           "dueDate": "12/11/2026",
@@ -2121,8 +2129,16 @@
       "className": "WORLD STUDIES",
       "teacher": "Donald Dull Jr",
       "period": "7",
-      "currentGrade": 54,
+      "currentGrade": 53,
       "assignments": [
+        {
+          "name": "Ch 21-3 desalination",
+          "dueDate": "12/17/2026",
+          "earnedPoints": 5,
+          "totalPoints": 15,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "Ch 20-1 Health Care Issues",
           "dueDate": "12/11/2026",
