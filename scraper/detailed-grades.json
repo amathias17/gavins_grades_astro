@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-17T01:16:56.092Z",
+    "scrapedAt": "2026-12-17T17:48:08.873Z",
     "totalClasses": 13,
-    "totalAssignments": 320
+    "totalAssignments": 321
   },
   "classes": [
     {
@@ -1329,7 +1329,7 @@
       "className": "ANATOMY & PHYSIOL",
       "teacher": "Denise Condo",
       "period": "5",
-      "currentGrade": 83,
+      "currentGrade": 84,
       "assignments": [
         {
           "name": "Human Blood",
@@ -1338,6 +1338,14 @@
           "totalPoints": 30,
           "weight": 1,
           "graded": false
+        },
+        {
+          "name": "Resp. System Notes",
+          "dueDate": "12/17/2026",
+          "earnedPoints": 5,
+          "totalPoints": 5,
+          "weight": 1,
+          "graded": true
         },
         {
           "name": "Human Blood",
