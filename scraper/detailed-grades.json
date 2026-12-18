@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-17T17:48:08.873Z",
+    "scrapedAt": "2026-12-18T23:33:03.833Z",
     "totalClasses": 13,
-    "totalAssignments": 321
+    "totalAssignments": 323
   },
   "classes": [
     {
@@ -593,7 +593,7 @@
       "className": "CHEMISTRY",
       "teacher": "Patrick Kirby",
       "period": "3",
-      "currentGrade": 45,
+      "currentGrade": 47,
       "assignments": [
         {
           "name": "Tollens Reagent Reading",
@@ -876,14 +876,6 @@
           "graded": false
         },
         {
-          "name": "Desk Ball 10/2",
-          "dueDate": "10/05/2026",
-          "earnedPoints": 10,
-          "totalPoints": 2,
-          "weight": 1,
-          "graded": true
-        },
-        {
           "name": "Experimentation/Branches of Chemistry Quiz",
           "dueDate": "10/05/2026",
           "earnedPoints": 0,
@@ -898,6 +890,14 @@
           "totalPoints": 0,
           "weight": 1,
           "graded": false
+        },
+        {
+          "name": "Desk Ball 10/2",
+          "dueDate": "10/05/2026",
+          "earnedPoints": 10,
+          "totalPoints": 2,
+          "weight": 1,
+          "graded": true
         },
         {
           "name": "Careers in Chemistry",
@@ -2481,8 +2481,24 @@
       "className": "ENGLISH 11",
       "teacher": "Audrey Cromell",
       "period": "8",
-      "currentGrade": 97,
+      "currentGrade": 98,
       "assignments": [
+        {
+          "name": "F451 Part 2 Creative Project",
+          "dueDate": "12/22/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "\"Sieve & Sand\" Assessment",
+          "dueDate": "12/17/2026",
+          "earnedPoints": 0,
+          "totalPoints": 15,
+          "weight": 1,
+          "graded": false
+        },
         {
           "name": "F451 Notes Pages 67-106",
           "dueDate": "12/16/2026",
