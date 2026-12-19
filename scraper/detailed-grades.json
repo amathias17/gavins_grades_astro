@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-19T16:44:43.314Z",
+    "scrapedAt": "2026-12-19T22:44:03.037Z",
     "totalClasses": 13,
     "totalAssignments": 325
   },
@@ -478,9 +478,9 @@
         {
           "name": "Week 14",
           "dueDate": "12/04/2026",
-          "earnedPoints": 40,
-          "totalPoints": 40,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -948,7 +948,7 @@
           "graded": false
         },
         {
-          "name": "Robert Bunsen Reading",
+          "name": "Equipment Quiz",
           "dueDate": "09/21/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -956,7 +956,7 @@
           "graded": false
         },
         {
-          "name": "Equipment Quiz",
+          "name": "Robert Bunsen Reading",
           "dueDate": "09/21/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1022,10 +1022,10 @@
         {
           "name": "Policy & Room Quiz",
           "dueDate": "09/08/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
-          "graded": true
+          "earnedPoints": 0,
+          "totalPoints": 0,
+          "weight": 1,
+          "graded": false
         },
         {
           "name": "Safety Second",
@@ -1396,6 +1396,14 @@
           "graded": true
         },
         {
+          "name": "Bladder Lab",
+          "dueDate": "12/08/2026",
+          "earnedPoints": 6,
+          "totalPoints": 5,
+          "weight": 1,
+          "graded": true
+        },
+        {
           "name": "Urinary system noteshell",
           "dueDate": "12/08/2026",
           "earnedPoints": 0,
@@ -1407,14 +1415,6 @@
           "name": "Urinary Exit Slip",
           "dueDate": "12/08/2026",
           "earnedPoints": 4,
-          "totalPoints": 5,
-          "weight": 1,
-          "graded": true
-        },
-        {
-          "name": "Bladder Lab",
-          "dueDate": "12/08/2026",
-          "earnedPoints": 6,
           "totalPoints": 5,
           "weight": 1,
           "graded": true
