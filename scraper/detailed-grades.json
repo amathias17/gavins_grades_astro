@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-19T22:44:03.037Z",
+    "scrapedAt": "2026-12-20T17:01:58.095Z",
     "totalClasses": 13,
-    "totalAssignments": 325
+    "totalAssignments": 327
   },
   "classes": [
     {
@@ -478,9 +478,9 @@
         {
           "name": "Week 14",
           "dueDate": "12/04/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 40,
+          "totalPoints": 40,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1420,17 +1420,17 @@
           "graded": true
         },
         {
-          "name": "Energy and you!",
+          "name": "Obesity Written Conversation",
           "dueDate": "12/07/2026",
-          "earnedPoints": 6,
+          "earnedPoints": 5,
           "totalPoints": 5,
           "weight": 1,
           "graded": true
         },
         {
-          "name": "Obesity Written Conversation",
+          "name": "Energy and you!",
           "dueDate": "12/07/2026",
-          "earnedPoints": 5,
+          "earnedPoints": 6,
           "totalPoints": 5,
           "weight": 1,
           "graded": true
@@ -1450,6 +1450,14 @@
           "totalPoints": 10,
           "weight": 1,
           "graded": true
+        },
+        {
+          "name": "Frog Lab-COmparative Anatomy -",
+          "dueDate": "11/23/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": false
         },
         {
           "name": "Thin slide tattoos/ skin",
@@ -1800,6 +1808,14 @@
           "dueDate": "12/18/2026",
           "earnedPoints": 0,
           "totalPoints": 20,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "Winter Individual Dome Quiz",
+          "dueDate": "12/18/2026",
+          "earnedPoints": 0,
+          "totalPoints": 30,
           "weight": 1,
           "graded": false
         },
