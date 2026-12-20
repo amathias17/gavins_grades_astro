@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "12/20/2026, 12:01 PM",
+    "last_updated": "12/20/2026, 06:01 PM",
     "most_recent_date": "12/20/2026",
     "total_classes": 13
   },
@@ -152,7 +152,7 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 70,
+      "current_grade": 72,
       "letter_grade": "C"
     },
     {
@@ -2890,7 +2890,7 @@
       "12/17/2026": 70,
       "12/18/2026": 70,
       "12/19/2026": 70,
-      "12/20/2026": 70
+      "12/20/2026": 72
     },
     "Mod Film & Culture": {
       "8/25/2026": null,

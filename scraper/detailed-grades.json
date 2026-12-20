@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-20T17:01:58.095Z",
+    "scrapedAt": "2026-12-20T23:01:32.588Z",
     "totalClasses": 13,
     "totalAssignments": 327
   },
@@ -948,7 +948,7 @@
           "graded": false
         },
         {
-          "name": "Equipment Quiz",
+          "name": "Robert Bunsen Reading",
           "dueDate": "09/21/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -956,7 +956,7 @@
           "graded": false
         },
         {
-          "name": "Robert Bunsen Reading",
+          "name": "Equipment Quiz",
           "dueDate": "09/21/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1793,7 +1793,7 @@
       "className": "ASTRONOMY",
       "teacher": "James Krug",
       "period": "6",
-      "currentGrade": 70,
+      "currentGrade": 72,
       "assignments": [
         {
           "name": "Anticoded Msg Part 1: Graph...",
