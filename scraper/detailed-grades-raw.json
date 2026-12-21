@@ -1690,10 +1690,10 @@
     "assignmentName": "SI Units Notes",
     "dateDue": "10/07/2026",
     "dueDate": "10/07/2026",
-    "earnedPoints": 0,
-    "totalPoints": 0,
-    "weight": 1,
-    "graded": false
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
+    "graded": true
   },
   {
     "classId": "47762",
@@ -1857,13 +1857,13 @@
   },
   {
     "classId": "47762",
-    "assignmentId": "1656962",
+    "assignmentId": "1656882",
     "studentId": "1396",
     "className": "CHEMISTRY",
     "teacher": "Patrick Kirby",
     "period": "3",
     "currentGrade": 47,
-    "assignmentName": "Robert Bunsen Reading",
+    "assignmentName": "Equipment Quiz",
     "dateDue": "09/21/2026",
     "dueDate": "09/21/2026",
     "earnedPoints": 0,
@@ -1873,13 +1873,13 @@
   },
   {
     "classId": "47762",
-    "assignmentId": "1656882",
+    "assignmentId": "1656962",
     "studentId": "1396",
     "className": "CHEMISTRY",
     "teacher": "Patrick Kirby",
     "period": "3",
     "currentGrade": 47,
-    "assignmentName": "Equipment Quiz",
+    "assignmentName": "Robert Bunsen Reading",
     "dateDue": "09/21/2026",
     "dueDate": "09/21/2026",
     "earnedPoints": 0,
@@ -2538,9 +2538,9 @@
     "assignmentName": "Real Numbers Math Lib Activity",
     "dateDue": "09/09/2026",
     "dueDate": "09/09/2026",
-    "earnedPoints": 5,
-    "totalPoints": 0,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
@@ -2778,9 +2778,9 @@
     "assignmentName": "Urinary Part 1 (video w/ quest",
     "dateDue": "12/04/2026",
     "dueDate": "12/04/2026",
-    "earnedPoints": 6,
-    "totalPoints": 10,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
@@ -2842,9 +2842,9 @@
     "assignmentName": "Tissue Quiz",
     "dateDue": "11/05/2026",
     "dueDate": "11/05/2026",
-    "earnedPoints": 21,
-    "totalPoints": 25,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
@@ -3162,9 +3162,9 @@
     "assignmentName": "Elements in the body",
     "dateDue": "10/02/2026",
     "dueDate": "10/02/2026",
-    "earnedPoints": 0,
-    "totalPoints": 0,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {

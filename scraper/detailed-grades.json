@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-20T23:01:32.588Z",
+    "scrapedAt": "2026-12-21T07:02:47.288Z",
     "totalClasses": 13,
     "totalAssignments": 327
   },
@@ -862,10 +862,10 @@
         {
           "name": "SI Units Notes",
           "dueDate": "10/07/2026",
-          "earnedPoints": 0,
-          "totalPoints": 0,
-          "weight": 1,
-          "graded": false
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
+          "graded": true
         },
         {
           "name": "Metric and Imperial Units Notes",
@@ -948,7 +948,7 @@
           "graded": false
         },
         {
-          "name": "Robert Bunsen Reading",
+          "name": "Equipment Quiz",
           "dueDate": "09/21/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -956,7 +956,7 @@
           "graded": false
         },
         {
-          "name": "Equipment Quiz",
+          "name": "Robert Bunsen Reading",
           "dueDate": "09/21/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1302,9 +1302,9 @@
         {
           "name": "Real Numbers Math Lib Activity",
           "dueDate": "09/09/2026",
-          "earnedPoints": 5,
-          "totalPoints": 0,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -1438,9 +1438,9 @@
         {
           "name": "Urinary Part 1 (video w/ quest",
           "dueDate": "12/04/2026",
-          "earnedPoints": 6,
-          "totalPoints": 10,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -1470,9 +1470,9 @@
         {
           "name": "Tissue Quiz",
           "dueDate": "11/05/2026",
-          "earnedPoints": 21,
-          "totalPoints": 25,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -1630,9 +1630,9 @@
         {
           "name": "Elements in the body",
           "dueDate": "10/02/2026",
-          "earnedPoints": 0,
-          "totalPoints": 0,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
