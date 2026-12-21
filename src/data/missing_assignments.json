@@ -1,9 +1,49 @@
 {
   "metadata": {
-    "last_updated": "12/21/2026, 02:02 AM",
-    "count": 22
+    "last_updated": "12/21/2026, 03:59 PM",
+    "count": 30
   },
   "missing_assignments": [
+    {
+      "due_date": "12/21/2026",
+      "assignment_name": "Ch 22-1 Arabian Peninsula",
+      "class_name": "WORLD STUDIES",
+      "teacher": "Donald Dull Jr",
+      "category": "Class Work",
+      "max_points": "15"
+    },
+    {
+      "due_date": "12/21/2026",
+      "assignment_name": "Ch 22-1 Arabization",
+      "class_name": "WORLD STUDIES",
+      "teacher": "Donald Dull Jr",
+      "category": "Class Work",
+      "max_points": "10"
+    },
+    {
+      "due_date": "12/18/2026",
+      "assignment_name": "HW #7 Systems of 3 Equations",
+      "class_name": "INTRMEDIATE ALG II",
+      "teacher": "Jodi Lambertus",
+      "category": "Homework",
+      "max_points": "10"
+    },
+    {
+      "due_date": "12/17/2026",
+      "assignment_name": "Crystallization Reading",
+      "class_name": "CHEMISTRY",
+      "teacher": "Patrick Kirby",
+      "category": "Class Work",
+      "max_points": "20"
+    },
+    {
+      "due_date": "12/17/2026",
+      "assignment_name": "Half Life Lab",
+      "class_name": "ENVIRON SCIENCE    1",
+      "teacher": "Megan Kutruff",
+      "category": "Lab",
+      "max_points": "20"
+    },
     {
       "due_date": "12/15/2026",
       "assignment_name": "Human Blood",
@@ -14,11 +54,27 @@
     },
     {
       "due_date": "12/15/2026",
+      "assignment_name": "Three Mile Island Case Study",
+      "class_name": "ENVIRON SCIENCE    1",
+      "teacher": "Megan Kutruff",
+      "category": "Reading",
+      "max_points": "25"
+    },
+    {
+      "due_date": "12/15/2026",
       "assignment_name": "HW #6 Systems by Elimination",
       "class_name": "INTRMEDIATE ALG II",
       "teacher": "Jodi Lambertus",
       "category": "Homework",
       "max_points": "10"
+    },
+    {
+      "due_date": "12/14/2026",
+      "assignment_name": "Nuclear Energy: Fact or Crap",
+      "class_name": "ENVIRON SCIENCE    1",
+      "teacher": "Megan Kutruff",
+      "category": "Class Work",
+      "max_points": "15"
     },
     {
       "due_date": "12/11/2026",
@@ -27,6 +83,14 @@
       "teacher": "Patrick Kirby",
       "category": "Class Work",
       "max_points": "150"
+    },
+    {
+      "due_date": "12/11/2026",
+      "assignment_name": "Cookie Mining Lab",
+      "class_name": "ENVIRON SCIENCE    1",
+      "teacher": "Megan Kutruff",
+      "category": "Lab",
+      "max_points": "20"
     },
     {
       "due_date": "12/11/2026",

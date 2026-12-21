@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-21T07:02:47.288Z",
+    "scrapedAt": "2026-12-21T20:59:47.000Z",
     "totalClasses": 13,
-    "totalAssignments": 327
+    "totalAssignments": 335
   },
   "classes": [
     {
@@ -129,8 +129,40 @@
       "className": "ENVIRON SCIENCE    1",
       "teacher": "Megan Kutruff",
       "period": "1",
-      "currentGrade": 54,
+      "currentGrade": 41,
       "assignments": [
+        {
+          "name": "Half Life Lab",
+          "dueDate": "12/17/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Three Mile Island Case Study",
+          "dueDate": "12/15/2026",
+          "earnedPoints": 0,
+          "totalPoints": 25,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Nuclear Energy: Fact or Crap",
+          "dueDate": "12/14/2026",
+          "earnedPoints": 0,
+          "totalPoints": 15,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Cookie Mining Lab",
+          "dueDate": "12/11/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "Non-renewable Energy Poster",
           "dueDate": "12/10/2026",
@@ -468,6 +500,14 @@
       "currentGrade": 100,
       "assignments": [
         {
+          "name": "Week 16",
+          "dueDate": "12/21/2026",
+          "earnedPoints": 50,
+          "totalPoints": 50,
+          "weight": 1,
+          "graded": true
+        },
+        {
           "name": "Week 15",
           "dueDate": "12/11/2026",
           "earnedPoints": 50,
@@ -593,8 +633,16 @@
       "className": "CHEMISTRY",
       "teacher": "Patrick Kirby",
       "period": "3",
-      "currentGrade": 47,
+      "currentGrade": 45,
       "assignments": [
+        {
+          "name": "Crystallization Reading",
+          "dueDate": "12/17/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "Tollens Reagent Reading",
           "dueDate": "12/14/2026",
@@ -862,10 +910,10 @@
         {
           "name": "SI Units Notes",
           "dueDate": "10/07/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
-          "graded": true
+          "earnedPoints": 0,
+          "totalPoints": 0,
+          "weight": 1,
+          "graded": false
         },
         {
           "name": "Metric and Imperial Units Notes",
@@ -1065,16 +1113,8 @@
       "className": "INTRMEDIATE ALG II",
       "teacher": "Jodi Lambertus",
       "period": "4",
-      "currentGrade": 67,
+      "currentGrade": 62,
       "assignments": [
-        {
-          "name": "HW #6 Systems by Elimination",
-          "dueDate": "12/15/2026",
-          "earnedPoints": 0,
-          "totalPoints": 10,
-          "weight": 1,
-          "graded": true
-        },
         {
           "name": "HW #7 Systems of 3 Equations",
           "dueDate": "12/18/2026",
@@ -1302,9 +1342,9 @@
         {
           "name": "Real Numbers Math Lib Activity",
           "dueDate": "09/09/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 5,
+          "totalPoints": 0,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1331,14 +1371,6 @@
       "period": "5",
       "currentGrade": 84,
       "assignments": [
-        {
-          "name": "Human Blood",
-          "dueDate": "12/15/2026",
-          "earnedPoints": 0,
-          "totalPoints": 30,
-          "weight": 1,
-          "graded": false
-        },
         {
           "name": "Resp. System Notes",
           "dueDate": "12/17/2026",
@@ -1420,14 +1452,6 @@
           "graded": true
         },
         {
-          "name": "Obesity Written Conversation",
-          "dueDate": "12/07/2026",
-          "earnedPoints": 5,
-          "totalPoints": 5,
-          "weight": 1,
-          "graded": true
-        },
-        {
           "name": "Energy and you!",
           "dueDate": "12/07/2026",
           "earnedPoints": 6,
@@ -1436,11 +1460,19 @@
           "graded": true
         },
         {
+          "name": "Obesity Written Conversation",
+          "dueDate": "12/07/2026",
+          "earnedPoints": 5,
+          "totalPoints": 5,
+          "weight": 1,
+          "graded": true
+        },
+        {
           "name": "Urinary Part 1 (video w/ quest",
           "dueDate": "12/04/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 6,
+          "totalPoints": 10,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1470,9 +1502,9 @@
         {
           "name": "Tissue Quiz",
           "dueDate": "11/05/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 21,
+          "totalPoints": 25,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1597,7 +1629,7 @@
         },
         {
           "name": "Osmosis and cells close read",
-          "dueDate": "10/07/2026",
+          "dueDate": "10/08/2026",
           "earnedPoints": 7,
           "totalPoints": 10,
           "weight": 1,
@@ -1630,9 +1662,9 @@
         {
           "name": "Elements in the body",
           "dueDate": "10/02/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 0,
+          "totalPoints": 0,
+          "weight": 1,
           "graded": true
         },
         {
@@ -2169,8 +2201,40 @@
       "className": "WORLD STUDIES",
       "teacher": "Donald Dull Jr",
       "period": "7",
-      "currentGrade": 53,
+      "currentGrade": 49,
       "assignments": [
+        {
+          "name": "Ch 22-1 Arabian Peninsula",
+          "dueDate": "12/21/2026",
+          "earnedPoints": 0,
+          "totalPoints": 15,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Ch 22-1 Arabization",
+          "dueDate": "12/21/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Ch 22-1 Arabian Peninsula",
+          "dueDate": "12/21/2026",
+          "earnedPoints": 31,
+          "totalPoints": 33,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Ch 22-1 Arabization",
+          "dueDate": "12/21/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "Ch 21-3 desalination",
           "dueDate": "12/17/2026",
