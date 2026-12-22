@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "12/22/2026, 02:58 AM",
+    "last_updated": "12/22/2026, 01:58 PM",
     "most_recent_date": "12/22/2026",
     "total_classes": 13
   },
@@ -107,7 +107,7 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 62,
+      "current_grade": 65,
       "letter_grade": "D"
     },
     {
@@ -122,8 +122,8 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 84,
-      "letter_grade": "B"
+      "current_grade": 70,
+      "letter_grade": "C"
     },
     {
       "class_name": "Science Of Science Fiction",
@@ -197,8 +197,8 @@
       "q3_letter_grade": null,
       "q4_grade": null,
       "q4_letter_grade": null,
-      "current_grade": 98,
-      "letter_grade": "A"
+      "current_grade": 85,
+      "letter_grade": "B"
     }
   ],
   "grade_history": {
@@ -2596,7 +2596,7 @@
       "12/19/2026": 67,
       "12/20/2026": 67,
       "12/21/2026": 62,
-      "12/22/2026": 62
+      "12/22/2026": 65
     },
     "Anatomy & Physiol": {
       "8/25/2026": null,
@@ -2700,7 +2700,7 @@
       "12/19/2026": 84,
       "12/20/2026": 84,
       "12/21/2026": 84,
-      "12/22/2026": 84
+      "12/22/2026": 70
     },
     "Science Of Science Fiction": {
       "8/25/2026": null,
@@ -3220,7 +3220,7 @@
       "12/19/2026": 98,
       "12/20/2026": 98,
       "12/21/2026": 98,
-      "12/22/2026": 98
+      "12/22/2026": 85
     },
     "Chemistry": {
       "11/4/2026": 0,
@@ -3262,7 +3262,7 @@
       "12/22/2026": 45
     }
   },
-  "overall_average": 69,
+  "overall_average": 66,
   "average_history": {
     "11/24/2025": 84,
     "11/25/2025": 84,
@@ -3638,7 +3638,7 @@
     "12/19/2026": 72,
     "12/20/2026": 72,
     "12/21/2026": 69,
-    "12/22/2026": 69
+    "12/22/2026": 66
   },
   "streak": 0,
   "streak_history": {

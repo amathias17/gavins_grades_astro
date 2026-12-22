@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-22T07:58:27.737Z",
+    "scrapedAt": "2026-12-22T18:58:46.258Z",
     "totalClasses": 13,
-    "totalAssignments": 336
+    "totalAssignments": 342
   },
   "classes": [
     {
@@ -1113,8 +1113,16 @@
       "className": "INTRMEDIATE ALG II",
       "teacher": "Jodi Lambertus",
       "period": "4",
-      "currentGrade": 62,
+      "currentGrade": 65,
       "assignments": [
+        {
+          "name": "Christmas Trivia",
+          "dueDate": "12/22/2026",
+          "earnedPoints": 4,
+          "totalPoints": 0,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "HW #7 Systems of 3 Equations",
           "dueDate": "12/18/2026",
@@ -1286,9 +1294,9 @@
         {
           "name": "HW #6 Compound Inequalities",
           "dueDate": "10/05/2026",
-          "earnedPoints": 0,
-          "totalPoints": 10,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -1369,8 +1377,32 @@
       "className": "ANATOMY & PHYSIOL",
       "teacher": "Denise Condo",
       "period": "5",
-      "currentGrade": 84,
+      "currentGrade": 70,
       "assignments": [
+        {
+          "name": "Resp. System Disorders",
+          "dueDate": "12/23/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Respiratory Anatomy",
+          "dueDate": "12/22/2026",
+          "earnedPoints": 10,
+          "totalPoints": 15,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Resp System Study Guide",
+          "dueDate": "12/22/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "Resp. System Notes",
           "dueDate": "12/17/2026",
@@ -1488,6 +1520,22 @@
           "dueDate": "11/23/2026",
           "earnedPoints": 0,
           "totalPoints": 20,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "Digestive System Coloring",
+          "dueDate": "11/18/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": false
+        },
+        {
+          "name": "Integumentary SG",
+          "dueDate": "11/13/2026",
+          "earnedPoints": 0,
+          "totalPoints": 10,
           "weight": 1,
           "graded": false
         },
@@ -2220,14 +2268,6 @@
           "graded": true
         },
         {
-          "name": "Ch 22-1 Arabization",
-          "dueDate": "12/21/2026",
-          "earnedPoints": 0,
-          "totalPoints": 10,
-          "weight": 1,
-          "graded": true
-        },
-        {
           "name": "Ch 22-1 Arabian Peninsula",
           "dueDate": "12/21/2026",
           "earnedPoints": 31,
@@ -2585,8 +2625,16 @@
       "className": "ENGLISH 11",
       "teacher": "Audrey Cromell",
       "period": "8",
-      "currentGrade": 98,
+      "currentGrade": 85,
       "assignments": [
+        {
+          "name": "F451 Part 2 Creative Project",
+          "dueDate": "12/22/2026",
+          "earnedPoints": 0,
+          "totalPoints": 20,
+          "weight": 1,
+          "graded": true
+        },
         {
           "name": "F451 Part 2 Creative Project",
           "dueDate": "12/22/2026",
