@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-22T18:58:46.258Z",
+    "scrapedAt": "2026-12-23T00:08:32.271Z",
     "totalClasses": 13,
-    "totalAssignments": 342
+    "totalAssignments": 345
   },
   "classes": [
     {
@@ -1294,9 +1294,9 @@
         {
           "name": "HW #6 Compound Inequalities",
           "dueDate": "10/05/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1524,6 +1524,14 @@
           "graded": false
         },
         {
+          "name": "Frog Digestive system Lab",
+          "dueDate": "11/23/2026",
+          "earnedPoints": 0,
+          "totalPoints": 50,
+          "weight": 1,
+          "graded": false
+        },
+        {
           "name": "Digestive System Coloring",
           "dueDate": "11/18/2026",
           "earnedPoints": 0,
@@ -1540,7 +1548,23 @@
           "graded": false
         },
         {
+          "name": "Integ. Disorders",
+          "dueDate": "11/13/2026",
+          "earnedPoints": 6,
+          "totalPoints": 10,
+          "weight": 1,
+          "graded": true
+        },
+        {
           "name": "Thin slide tattoos/ skin",
+          "dueDate": "11/06/2026",
+          "earnedPoints": 5,
+          "totalPoints": 5,
+          "weight": 1,
+          "graded": true
+        },
+        {
+          "name": "Tattoos-CR and written convesa",
           "dueDate": "11/06/2026",
           "earnedPoints": 5,
           "totalPoints": 5,
