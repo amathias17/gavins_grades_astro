@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-25T18:32:06.480Z",
+    "scrapedAt": "2026-12-25T23:47:44.701Z",
     "totalClasses": 13,
     "totalAssignments": 347
   },
@@ -1068,7 +1068,7 @@
           "graded": false
         },
         {
-          "name": "Safety Contract - Sign/Return",
+          "name": "Safety Videos",
           "dueDate": "09/10/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1076,7 +1076,7 @@
           "graded": false
         },
         {
-          "name": "Safety Videos",
+          "name": "Safety Contract - Sign/Return",
           "dueDate": "09/10/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1366,9 +1366,9 @@
         {
           "name": "Real Numbers Math Lib Activity",
           "dueDate": "09/09/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 5,
+          "totalPoints": 0,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1494,9 +1494,9 @@
         {
           "name": "Urinary Exit Slip",
           "dueDate": "12/08/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 4,
+          "totalPoints": 5,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1518,9 +1518,9 @@
         {
           "name": "Urinary Part 1 (video w/ quest",
           "dueDate": "12/04/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 6,
+          "totalPoints": 10,
+          "weight": 1,
           "graded": true
         },
         {
@@ -1862,9 +1862,9 @@
         {
           "name": "Organization C.M and notes",
           "dueDate": "09/09/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 15,
+          "totalPoints": 15,
+          "weight": 1,
           "graded": true
         },
         {

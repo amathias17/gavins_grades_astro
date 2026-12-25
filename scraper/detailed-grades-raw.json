@@ -2097,13 +2097,13 @@
   },
   {
     "classId": "47762",
-    "assignmentId": "1649071",
+    "assignmentId": "1650428",
     "studentId": "1396",
     "className": "CHEMISTRY",
     "teacher": "Patrick Kirby",
     "period": "3",
     "currentGrade": 55,
-    "assignmentName": "Safety Contract - Sign/Return",
+    "assignmentName": "Safety Videos",
     "dateDue": "09/10/2026",
     "dueDate": "09/10/2026",
     "earnedPoints": 0,
@@ -2113,13 +2113,13 @@
   },
   {
     "classId": "47762",
-    "assignmentId": "1650428",
+    "assignmentId": "1649071",
     "studentId": "1396",
     "className": "CHEMISTRY",
     "teacher": "Patrick Kirby",
     "period": "3",
     "currentGrade": 55,
-    "assignmentName": "Safety Videos",
+    "assignmentName": "Safety Contract - Sign/Return",
     "dateDue": "09/10/2026",
     "dueDate": "09/10/2026",
     "earnedPoints": 0,
@@ -2682,9 +2682,9 @@
     "assignmentName": "Real Numbers Math Lib Activity",
     "dateDue": "09/09/2026",
     "dueDate": "09/09/2026",
-    "earnedPoints": 12,
-    "totalPoints": 11,
-    "weight": null,
+    "earnedPoints": 5,
+    "totalPoints": 0,
+    "weight": 1,
     "graded": true
   },
   {
@@ -2922,9 +2922,9 @@
     "assignmentName": "Urinary Exit Slip",
     "dateDue": "12/08/2026",
     "dueDate": "12/08/2026",
-    "earnedPoints": 12,
-    "totalPoints": 11,
-    "weight": null,
+    "earnedPoints": 4,
+    "totalPoints": 5,
+    "weight": 1,
     "graded": true
   },
   {
@@ -2970,9 +2970,9 @@
     "assignmentName": "Urinary Part 1 (video w/ quest",
     "dateDue": "12/04/2026",
     "dueDate": "12/04/2026",
-    "earnedPoints": 12,
-    "totalPoints": 11,
-    "weight": null,
+    "earnedPoints": 6,
+    "totalPoints": 10,
+    "weight": 1,
     "graded": true
   },
   {
@@ -3658,9 +3658,9 @@
     "assignmentName": "Organization C.M and notes",
     "dateDue": "09/09/2026",
     "dueDate": "09/09/2026",
-    "earnedPoints": 12,
-    "totalPoints": 11,
-    "weight": null,
+    "earnedPoints": 15,
+    "totalPoints": 15,
+    "weight": 1,
     "graded": true
   },
   {
