@@ -1882,10 +1882,10 @@
     "assignmentName": "Units Reading",
     "dateDue": "10/05/2026",
     "dueDate": "10/05/2026",
-    "earnedPoints": 0,
-    "totalPoints": 0,
-    "weight": 1,
-    "graded": false
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
+    "graded": true
   },
   {
     "classId": "47762",
@@ -4250,9 +4250,9 @@
     "assignmentName": "Summer Sky Drawing",
     "dateDue": "10/06/2026",
     "dueDate": "10/06/2026",
-    "earnedPoints": 15,
-    "totalPoints": 15,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
@@ -4794,9 +4794,9 @@
     "assignmentName": "Ch 19-1 Early East African Civilization",
     "dateDue": "11/05/2026",
     "dueDate": "11/05/2026",
-    "earnedPoints": 7,
-    "totalPoints": 10,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
