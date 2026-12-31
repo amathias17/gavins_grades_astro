@@ -1466,9 +1466,9 @@
     "assignmentName": "ECM Reading",
     "dateDue": "11/09/2026",
     "dueDate": "11/09/2026",
-    "earnedPoints": 0,
-    "totalPoints": 10,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
@@ -1882,10 +1882,10 @@
     "assignmentName": "Units Reading",
     "dateDue": "10/05/2026",
     "dueDate": "10/05/2026",
-    "earnedPoints": 12,
-    "totalPoints": 11,
-    "weight": null,
-    "graded": true
+    "earnedPoints": 0,
+    "totalPoints": 0,
+    "weight": 1,
+    "graded": false
   },
   {
     "classId": "47762",
@@ -2097,13 +2097,13 @@
   },
   {
     "classId": "47762",
-    "assignmentId": "1650428",
+    "assignmentId": "1649071",
     "studentId": "1396",
     "className": "CHEMISTRY",
     "teacher": "Patrick Kirby",
     "period": "3",
     "currentGrade": 55,
-    "assignmentName": "Safety Videos",
+    "assignmentName": "Safety Contract - Sign/Return",
     "dateDue": "09/10/2026",
     "dueDate": "09/10/2026",
     "earnedPoints": 0,
@@ -2113,13 +2113,13 @@
   },
   {
     "classId": "47762",
-    "assignmentId": "1649071",
+    "assignmentId": "1650428",
     "studentId": "1396",
     "className": "CHEMISTRY",
     "teacher": "Patrick Kirby",
     "period": "3",
     "currentGrade": 55,
-    "assignmentName": "Safety Contract - Sign/Return",
+    "assignmentName": "Safety Videos",
     "dateDue": "09/10/2026",
     "dueDate": "09/10/2026",
     "earnedPoints": 0,
@@ -3658,9 +3658,9 @@
     "assignmentName": "Organization C.M and notes",
     "dateDue": "09/09/2026",
     "dueDate": "09/09/2026",
-    "earnedPoints": 15,
-    "totalPoints": 15,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
@@ -4250,9 +4250,9 @@
     "assignmentName": "Summer Sky Drawing",
     "dateDue": "10/06/2026",
     "dueDate": "10/06/2026",
-    "earnedPoints": 12,
-    "totalPoints": 11,
-    "weight": null,
+    "earnedPoints": 15,
+    "totalPoints": 15,
+    "weight": 1,
     "graded": true
   },
   {
@@ -4794,9 +4794,9 @@
     "assignmentName": "Ch 19-1 Early East African Civilization",
     "dateDue": "11/05/2026",
     "dueDate": "11/05/2026",
-    "earnedPoints": 12,
-    "totalPoints": 11,
-    "weight": null,
+    "earnedPoints": 7,
+    "totalPoints": 10,
+    "weight": 1,
     "graded": true
   },
   {
@@ -5194,9 +5194,9 @@
     "assignmentName": "ch 1 5 areas of social studies",
     "dateDue": "09/02/2026",
     "dueDate": "09/02/2026",
-    "earnedPoints": 10,
-    "totalPoints": 10,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {

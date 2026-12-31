@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-31T07:50:22.015Z",
+    "scrapedAt": "2026-12-31T19:40:36.861Z",
     "totalClasses": 13,
     "totalAssignments": 347
   },
@@ -750,9 +750,9 @@
         {
           "name": "ECM Reading",
           "dueDate": "11/09/2026",
-          "earnedPoints": 0,
-          "totalPoints": 10,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -958,10 +958,10 @@
         {
           "name": "Units Reading",
           "dueDate": "10/05/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
-          "graded": true
+          "earnedPoints": 0,
+          "totalPoints": 0,
+          "weight": 1,
+          "graded": false
         },
         {
           "name": "Careers in Chemistry",
@@ -1068,7 +1068,7 @@
           "graded": false
         },
         {
-          "name": "Safety Videos",
+          "name": "Safety Contract - Sign/Return",
           "dueDate": "09/10/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1076,7 +1076,7 @@
           "graded": false
         },
         {
-          "name": "Safety Contract - Sign/Return",
+          "name": "Safety Videos",
           "dueDate": "09/10/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1862,9 +1862,9 @@
         {
           "name": "Organization C.M and notes",
           "dueDate": "09/09/2026",
-          "earnedPoints": 15,
-          "totalPoints": 15,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -2166,9 +2166,9 @@
         {
           "name": "Summer Sky Drawing",
           "dueDate": "10/06/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 15,
+          "totalPoints": 15,
+          "weight": 1,
           "graded": true
         },
         {
@@ -2454,9 +2454,9 @@
         {
           "name": "Ch 19-1 Early East African Civilization",
           "dueDate": "11/05/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 7,
+          "totalPoints": 10,
+          "weight": 1,
           "graded": true
         },
         {
@@ -2654,9 +2654,9 @@
         {
           "name": "ch 1 5 areas of social studies",
           "dueDate": "09/02/2026",
-          "earnedPoints": 10,
-          "totalPoints": 10,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         }
       ]
