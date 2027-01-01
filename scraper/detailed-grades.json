@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2026-12-31T19:40:36.861Z",
+    "scrapedAt": "2027-01-01T08:00:56.802Z",
     "totalClasses": 13,
     "totalAssignments": 347
   },
@@ -750,9 +750,9 @@
         {
           "name": "ECM Reading",
           "dueDate": "11/09/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 0,
+          "totalPoints": 10,
+          "weight": 1,
           "graded": true
         },
         {
@@ -806,9 +806,9 @@
         {
           "name": "Jane Toppan",
           "dueDate": "11/02/2026",
-          "earnedPoints": 0,
-          "totalPoints": 20,
-          "weight": 1,
+          "earnedPoints": 12,
+          "totalPoints": 11,
+          "weight": null,
           "graded": true
         },
         {
@@ -1862,9 +1862,9 @@
         {
           "name": "Organization C.M and notes",
           "dueDate": "09/09/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 15,
+          "totalPoints": 15,
+          "weight": 1,
           "graded": true
         },
         {
@@ -2654,9 +2654,9 @@
         {
           "name": "ch 1 5 areas of social studies",
           "dueDate": "09/02/2026",
-          "earnedPoints": 12,
-          "totalPoints": 11,
-          "weight": null,
+          "earnedPoints": 10,
+          "totalPoints": 10,
+          "weight": 1,
           "graded": true
         }
       ]

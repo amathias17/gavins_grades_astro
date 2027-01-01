@@ -1466,9 +1466,9 @@
     "assignmentName": "ECM Reading",
     "dateDue": "11/09/2026",
     "dueDate": "11/09/2026",
-    "earnedPoints": 12,
-    "totalPoints": 11,
-    "weight": null,
+    "earnedPoints": 0,
+    "totalPoints": 10,
+    "weight": 1,
     "graded": true
   },
   {
@@ -1578,9 +1578,9 @@
     "assignmentName": "Jane Toppan",
     "dateDue": "11/02/2026",
     "dueDate": "11/02/2026",
-    "earnedPoints": 0,
-    "totalPoints": 20,
-    "weight": 1,
+    "earnedPoints": 12,
+    "totalPoints": 11,
+    "weight": null,
     "graded": true
   },
   {
@@ -3658,9 +3658,9 @@
     "assignmentName": "Organization C.M and notes",
     "dateDue": "09/09/2026",
     "dueDate": "09/09/2026",
-    "earnedPoints": 12,
-    "totalPoints": 11,
-    "weight": null,
+    "earnedPoints": 15,
+    "totalPoints": 15,
+    "weight": 1,
     "graded": true
   },
   {
@@ -5194,9 +5194,9 @@
     "assignmentName": "ch 1 5 areas of social studies",
     "dateDue": "09/02/2026",
     "dueDate": "09/02/2026",
-    "earnedPoints": 12,
-    "totalPoints": 11,
-    "weight": null,
+    "earnedPoints": 10,
+    "totalPoints": 10,
+    "weight": 1,
     "graded": true
   },
   {
