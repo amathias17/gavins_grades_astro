@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "scrapedAt": "2027-01-02T07:39:44.584Z",
+    "scrapedAt": "2027-01-02T18:01:40.128Z",
     "totalClasses": 13,
     "totalAssignments": 348
   },
@@ -1084,7 +1084,7 @@
           "graded": false
         },
         {
-          "name": "Safety Second",
+          "name": "Policy & Room Quiz",
           "dueDate": "09/08/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1092,7 +1092,7 @@
           "graded": false
         },
         {
-          "name": "Policy & Room Quiz",
+          "name": "Safety Second",
           "dueDate": "09/08/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
