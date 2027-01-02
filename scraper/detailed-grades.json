@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scrapedAt": "2027-01-02T01:02:41.659Z",
+    "scrapedAt": "2027-01-02T07:39:44.584Z",
     "totalClasses": 13,
-    "totalAssignments": 347
+    "totalAssignments": 348
   },
   "classes": [
     {
@@ -1084,7 +1084,7 @@
           "graded": false
         },
         {
-          "name": "Policy & Room Quiz",
+          "name": "Safety Second",
           "dueDate": "09/08/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1092,7 +1092,7 @@
           "graded": false
         },
         {
-          "name": "Safety Second",
+          "name": "Policy & Room Quiz",
           "dueDate": "09/08/2026",
           "earnedPoints": 0,
           "totalPoints": 0,
@@ -1915,6 +1915,14 @@
       "period": "6",
       "currentGrade": 74,
       "assignments": [
+        {
+          "name": "History Channel Interactive...",
+          "dueDate": "01/06/2027",
+          "earnedPoints": 0,
+          "totalPoints": 38,
+          "weight": 1,
+          "graded": false
+        },
         {
           "name": "\"Season of Light\" Sky Show",
           "dueDate": "12/21/2026",
